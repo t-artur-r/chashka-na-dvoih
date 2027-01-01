@@ -2,7 +2,7 @@
 <html lang="ru"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fcf7ed"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Чашка на двоих · Гадание на кофейной гуще</title>
-<meta name="description" content="Выбери образ в кофейной гуще и сравни свою версию с версией бабушки Миры. Можно взять фото своей чашки или одну из наших.">
+<meta name="description" content="Покажи бабушке Мире фото чашки. Нейросеть поищет в кофейной гуще знакомые очертания, а Мира расскажет, что они могут означать.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='80' font-size='80'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'"><style>*{box-sizing:border-box}
 :root{--ink:#203b30;--muted:#66594f;--paper:#fcf8f0;--cream:#f2e9db;--rus:#9b492c;--line:#dacdbc;--ser:Georgia,"Times New Roman",serif;--green:#204939}
@@ -58,12 +58,12 @@ p{font-size:18px;line-height:1.64;color:var(--muted)}
 .picture img{aspect-ratio:1/1;object-position:center;border-radius:50%}
 .drawing{position:absolute;top:0;left:0;width:100%;height:100%;fill:none;stroke:#fff4bd;stroke-linecap:round;stroke-linejoin:round;stroke-width:3px;filter:drop-shadow(0 1px 3px #8e4514)}
 .drawing path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .65s ease}
-[data-see="glass"] .glass path,[data-see="tree"] .tree path{stroke-dashoffset:0;transition-duration:1.45s}
+[data-see="glass"] .glass path{stroke-dashoffset:0;transition-duration:1.45s}
 .chips{display:flex;gap:10px;flex-wrap:wrap}
 .chips button{border:1px solid #bcb3a0;min-height:44px;border-radius:50px;padding:9px 18px;font-size:16px;line-height:1.3}
 .chips button:hover{border-color:var(--green)}
 .chips button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
-#looks{margin:26px 0 24px}
+
 #note{font:italic 24px/1.45 var(--ser);color:var(--ink);min-height:4.35em;margin-bottom:17px}
 .under,.back{text-decoration:underline;text-underline-offset:5px;text-decoration-color:#bc9970}
 .stories{grid-template-columns:1.22fr 1fr 1fr;gap:26px;padding:100px 0}
@@ -140,7 +140,7 @@ blockquote{font-size:clamp(24px,2vw,34px);line-height:1.28;letter-spacing:-.025e
 @media(min-width:881px){.chosen{position:sticky;top:40px}}
 @media(max-width:1050px){.shell{width:90%}.hero .actions{gap:16px}.hero .button{padding-inline:21px}.heroart img{height:500px}.hero h1{font-size:6.5vw}.pair{gap:6%}.stories{gap:16px}nav{margin:0}.workspace,.result-grid{gap:4%}.samples{gap:10px}.samples button{font-size:14px}.storyintro{padding-right:2%}}
 @media(max-width:880px){nav{display:none}.head{min-height:75px}.hero{grid-template-columns:1fr .96fr}.heroart img{height:490px}.hero .actions{margin-top:24px;flex-direction:column;align-items:flex-start}.lead,p{font-size:17px}.label{font-size:13px;letter-spacing:.095em}.brand{font-size:24px}.pair{grid-template-columns:.88fr 1.12fr}.chips button{font-size:15px;padding-inline:14px}.stories{grid-template-columns:1fr 1fr;padding-block:65px}.storyintro{grid-column:span 2;max-width:540px;margin-bottom:12px}.storyintro br{display:none}.storyintro em:before{content:' '}.pname{font-size:25px}h2{font-size:44px}.workspace,.result-grid{grid-template-columns:1fr;gap:25px;max-width:570px;margin:auto}.drop{aspect-ratio:1.7}.dropmain svg{height:46px;width:46px;margin:0}.dropmain{gap:7px}.pintro{margin-bottom:24px}.samples{gap:18px}.samples img{aspect-ratio:1.5}.chosen img{aspect-ratio:1.5}.privacy{margin-top:10px}.drop.has{aspect-ratio:1.5}.controls{margin-top:3px}footer span{display:none}#product{padding:30px 0 55px}}
-@media(max-width:680px){.shell{width:89.5%}.head{min-height:68px}.head .brand{gap:6px;font-size:clamp(18px,5.3vw,23px)}.head .brand svg{width:32px;height:34px}.head .small{font-size:14px;min-height:39px;padding:9px 15px}.back{font-size:14px}.hero,.pair{display:flex;flex-direction:column;align-items:stretch;gap:30px}.hero{padding-block:37px 54px}.hero h1{font-size:clamp(47px,12.95vw,78px);margin:16px 0 17px}.lead{font-size:17px;line-height:1.5}.hero .actions{flex-direction:row;align-items:center;gap:14px;margin-top:25px}.hero .button{font-size:16px;min-height:53px;padding:12px 21px}.hero .watch{font-size:0;gap:0}.hero .play{height:52px;width:52px}.hero .play svg{height:21px;width:21px}.heroart{margin:auto;max-width:495px}.heroart img{height:auto;aspect-ratio:1.06;object-position:50% 57%;border-radius:49% 49% 12px 12px/49% 49% 12px 12px}.seal{left:-3.7%;bottom:6%;width:21%}.label{font-size:12px;gap:7px}.pair{padding-block:51px}.picture{width:79%;align-self:center}.ritual h2{margin-bottom:16px}#looks{gap:7px;margin:20px 0}#note{font-size:21px;margin-bottom:15px;min-height:0}h2{font-size:clamp(38px,9vw,54px);margin:12px 0 15px}.stories{gap:10px;padding-block:50px}.poster{border-radius:13px;aspect-ratio:9/15}.pname{font-size:19px}.poster .play{width:46px;height:46px;top:45%}summary{font-size:22px;padding-block:18px}.faqs .button{display:none}footer .shell{padding-block:28px;gap:20px;justify-content:center;flex-direction:column}.pintro p:not(.label){font-size:16px}.pintro h1{font-size:47px}#product{padding:25px 0 45px}.drop{aspect-ratio:1.94;border-radius:18px}.dropmain strong{font-size:25px}.dropmain span{font-size:15px;line-height:1.35}.dropmain svg{height:36px;width:36px}.dropmain{width:91%;gap:6px;padding:16px 0}.drop.has{aspect-ratio:1.45}.privacy,.fine{font-size:14px}.samples button{font-size:14px;letter-spacing:-.025em}.samples img{aspect-ratio:1;border-radius:11px}.samples{gap:11px}.workspace{gap:22px}#themes{display:grid;grid-template-columns:1fr 1fr;margin-bottom:24px}.chips button,#themes button{padding-inline:13px}h3{font-size:24px;margin-bottom:15px}.wide{margin-top:23px}.chosen img{margin-bottom:14px}#intro{font-size:21px}.result-grid{gap:23px}.result-grid .actions{margin-top:23px;gap:20px}.result-grid .button{width:100%}.result-grid .under{margin:auto}#symbol{font-size:49px}.actionbox{padding:17px}}
+@media(max-width:680px){.shell{width:89.5%}.head{min-height:68px}.head .brand{gap:6px;font-size:clamp(18px,5.3vw,23px)}.head .brand svg{width:32px;height:34px}.head .small{font-size:14px;min-height:39px;padding:9px 15px}.back{font-size:14px}.hero,.pair{display:flex;flex-direction:column;align-items:stretch;gap:30px}.hero{padding-block:37px 54px}.hero h1{font-size:clamp(47px,12.95vw,78px);margin:16px 0 17px}.lead{font-size:17px;line-height:1.5}.hero .actions{flex-direction:row;align-items:center;gap:14px;margin-top:25px}.hero .button{font-size:16px;min-height:53px;padding:12px 21px}.hero .watch{font-size:0;gap:0}.hero .play{height:52px;width:52px}.hero .play svg{height:21px;width:21px}.heroart{margin:auto;max-width:495px}.heroart img{height:auto;aspect-ratio:1.06;object-position:50% 57%;border-radius:49% 49% 12px 12px/49% 49% 12px 12px}.seal{left:-3.7%;bottom:6%;width:21%}.label{font-size:12px;gap:7px}.pair{padding-block:51px}.picture{width:79%;align-self:center}.ritual h2{margin-bottom:16px}#note{font-size:21px;margin-bottom:15px;min-height:0}h2{font-size:clamp(38px,9vw,54px);margin:12px 0 15px}.stories{gap:10px;padding-block:50px}.poster{border-radius:13px;aspect-ratio:9/15}.pname{font-size:19px}.poster .play{width:46px;height:46px;top:45%}summary{font-size:22px;padding-block:18px}.faqs .button{display:none}footer .shell{padding-block:28px;gap:20px;justify-content:center;flex-direction:column}.pintro p:not(.label){font-size:16px}.pintro h1{font-size:47px}#product{padding:25px 0 45px}.drop{aspect-ratio:1.94;border-radius:18px}.dropmain strong{font-size:25px}.dropmain span{font-size:15px;line-height:1.35}.dropmain svg{height:36px;width:36px}.dropmain{width:91%;gap:6px;padding:16px 0}.drop.has{aspect-ratio:1.45}.privacy,.fine{font-size:14px}.samples button{font-size:14px;letter-spacing:-.025em}.samples img{aspect-ratio:1;border-radius:11px}.samples{gap:11px}.workspace{gap:22px}#themes{display:grid;grid-template-columns:1fr 1fr;margin-bottom:24px}.chips button,#themes button{padding-inline:13px}h3{font-size:24px;margin-bottom:15px}.wide{margin-top:23px}.chosen img{margin-bottom:14px}#intro{font-size:21px}.result-grid{gap:23px}.result-grid .actions{margin-top:23px;gap:20px}.result-grid .button{width:100%}.result-grid .under{margin:auto}#symbol{font-size:49px}.actionbox{padding:17px}}
 @media(max-width:365px){.head .brand svg{display:none}.samples{gap:7px}.samples button{font-size:13px}.hero .actions{gap:9px}.hero .button{font-size:15px;padding-inline:15px}.hero .play{width:46px;height:46px}.chips button{font-size:14px;padding-inline:10px}.pname{font-size:17px}.label{letter-spacing:.05em}}
 @media(prefers-reduced-motion:reduce){*,*::after{transition:none!important;scroll-behavior:auto!important}}
 html{scroll-behavior:auto}
@@ -182,8 +182,8 @@ video{width:min(90vw,calc((94vh - 60px) * .5625));width:min(90vw,calc((94dvh - 6
 .samples{margin-top:22px}
 .samples img{aspect-ratio:1.4}
 #themes{margin:0}
-#signs{margin-bottom:26px;gap:8px}
-#signs button{padding-inline:15px}
+
+
 .chips button{font-weight:500}
 .controls h3{margin-bottom:14px}
 .controls .fine{max-width:480px}
@@ -206,7 +206,7 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
   .hero .actions .under{font-size:15px}
   .hero .button{padding-inline:20px}
   .head{min-height:74px}
-  #signs button,#themes button{padding-inline:13px}
+  #themes button{padding-inline:13px}
   .heroart figcaption{padding-right:7%}
   .heroart small{font-size:13px}
   .heroart .inset{bottom:-5%}
@@ -267,8 +267,8 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
  .samples{margin-top:13px}
  .samples img{aspect-ratio:1.38;margin-bottom:8px}
  .workspace{gap:19px}
- #signs{margin-bottom:20px;gap:7px}
- #signs button,#themes button,.chips button{font-size:15px;padding:8px 12px;min-height:42px}
+ 
+ #themes button,.chips button{font-size:15px;padding:8px 12px;min-height:42px}
  .controls h3{margin-bottom:12px}
  #themes{display:flex;gap:7px}
  #themes button{flex-grow:1}
@@ -292,7 +292,7 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
  .hero .actions .under{font-size:14px}
  .promise{font-size:12px}
  .heroart small{font-size:11px}
- #signs button,#themes button,.chips button{font-size:14px;padding:8px 10px}
+ #themes button,.chips button{font-size:14px;padding:8px 10px}
  .pintro h1,#symbol{font-size:43px}
 }
 @media(max-width:345px){
@@ -320,6 +320,55 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 @media(max-width:680px){#ritual .pair{padding-block:30px;gap:20px}#ritual .picture{width:min(69vw,290px)}#ritual .actions{gap:15px 18px}#ritual .button{padding-inline:20px}#ritual .chips button{font-size:15px}#ritual #note{min-height:0}}
 @media(max-width:380px){#ritual .chips button{padding-inline:9px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){#ritual .drawing path{transition:none}}
+#note{margin-top:22px}
+#product{max-width:1070px}.samples{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.samples img{aspect-ratio:1.13;object-fit:cover}.samples button{font-size:14px}
+#product .signature img{height:68px;width:68px;object-fit:cover}
+#product .controls h3{margin:4px 0 0;font:normal clamp(30px,3vw,40px)/1.13 var(--ser);letter-spacing:-.04em}
+#product .workspace{align-items:center}
+#product #themes{margin:24px 0 4px;display:grid;grid-template-columns:1fr 1fr;gap:11px}
+#themes button{font-size:16px;min-height:47px}#message:not(:empty){border-left:2px solid #c39259;padding:0 12px;margin:6px 0 16px}
+#read:disabled{opacity:.68}
+#product .drop.has{aspect-ratio:1.28}
+#product .drop.has #preview{object-fit:contain;background:#efe4d4}
+#product .drop.has.sample #preview{object-fit:cover}
+.shot{display:block;position:relative;max-width:100%;margin:auto;border-radius:22px;overflow:hidden;background:var(--cream)}
+#product .chosen .shot img{width:100%;height:auto;max-height:none;aspect-ratio:auto;display:block;margin:0;border-radius:0}
+#ink{inset:0;position:absolute;width:100%;height:100%;pointer-events:none;fill:none;stroke:#ffeeba;stroke-width:2.6px;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #321302) drop-shadow(0 0 1px #351609)}
+#ink path{vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;animation:trace 1.65s ease-out forwards}
+@keyframes trace{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){#ink path{animation:none;stroke-dashoffset:0}}
+.imageactions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 24px;margin-top:16px}
+.imageactions .under{font-size:15px;min-height:36px}
+#product .headshot img{width:54px;height:54px}#product .headshot{margin-bottom:10px}
+#product #story{font:normal clamp(23px,2.25vw,31px)/1.31 var(--ser);letter-spacing:-.02em;color:var(--ink);text-wrap:pretty;margin-top:12px}
+#product #act{font-size:17px}
+#tabs{margin:15px 0 17px}
+#symbol{overflow-wrap:anywhere;font-size:clamp(44px,4.7vw,65px)}
+#product .controls .fine{font-size:15px}
+#product .adjust button{min-height:34px}
+@media(min-width:881px){.shot{max-width:min(100%,calc(var(--ratio,1)*70vh))}}
+@media(max-width:880px){#product .samples{gap:9px}#product .samples button{font-size:13px}#product .signature img{height:53px;width:53px}#product #read{padding-inline:14px}}
+@media(max-width:680px){
+#product .workspace{align-items:stretch;gap:23px}
+#product .drop.has{aspect-ratio:1.65}
+#product .pintro p:not(.label){font-size:16px;line-height:1.4;max-width:350px;margin:auto}
+#product .samples img{aspect-ratio:1.15;border-radius:12px}
+#product .privacy{margin:10px 0 15px}
+#product .controls h3{font-size:28px}
+#product #themes{gap:8px;margin:14px 0 0}#product #themes button{min-height:42px}
+#product #read{margin-top:16px;min-height:50px}
+#product .controls .fine{font-size:14px}
+#product .shot{max-width:min(100%,calc(var(--ratio,1)*45vh));border-radius:16px}
+#product .imageactions{margin-top:9px}
+#product .result-grid{gap:15px}
+#product .headshot img{width:44px;height:44px}
+#product #symbol{font-size:43px}#product #intro{margin:8px 0}
+#product #story{font-size:23px}
+#product .adjust{justify-content:center}
+#product #act{font-size:16px}
+}
+
 </style>
 </head>
 <body id="top" data-route="home" data-mode="local">
@@ -341,8 +390,8 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 <div class="copy">
 <p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Гадание на кофейной гуще</p>
 <h1>Что на дне<br><em>твоей чашки?</em></h1>
-<p class="lead">Присаживайся, я как раз сварила кофе. Давай ты&nbsp;сначала скажешь, что видишь в&nbsp;гуще, а&nbsp;потом я расскажу, что вижу сама.</p>
-<div class="actions"><a id="myphoto" href="#cup" class="button">Загрузить фото</a><a href="#ritual" class="under">Попробовать без фото</a></div>
+<p class="lead">Присаживайся, я как раз сварила кофе. Покажи, что осталось на дне твоей чашки. Я обведу узор и расскажу, что мне в нём привиделось.</p>
+<div class="actions"><a id="myphoto" href="#cup" class="button">Загрузить фото</a><a href="#ritual" class="under">Посмотреть пример</a></div>
 <p class="fine promise">Бесплатно. Снимок останется на твоём устройстве.</p>
 </div>
 <figure class="heroart">
@@ -353,12 +402,11 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 </section>
 <section class="ritual" id="ritual"><div class="shell pair">
 <figure class="picture" data-see="none" id="vision"><img id="firstCup" src="toast.jpg" alt="У края чашки видна тонкая полоска гущи. К донышку она расширяется, вокруг рассыпаны крапинки." width="740" height="740">
-<svg viewBox="0 0 500 500" class="drawing" aria-hidden="true"><g class="glass"><path pathLength="1" d="M190 450 Q265 461 352 448"/><path pathLength="1" d="M273 453 C261 432 263 375 263 340"/><path pathLength="1" d="M262 341 C199 334 171 266 137 190 Q250 171 367 188 C337 259 325 325 262 341 Z"/><path pathLength="1" d="M233 260 a8 8 0 1 1 0 .1 M263 299 a6 6 0 1 0 0 .1 M287 241 a10 10 0 1 1 0 .1 M254 220 a5 5 0 1 1 0 .1 M283 274 a5 5 0 1 1 0 .1"/></g><g class="tree"><path pathLength="1" d="M178 456 Q217 454 237 425 Q244 337 204 294 L157 235 M294 435 Q272 328 330 270 L390 212 M225 459 Q248 443 264 420 Q277 449 342 449"/><path pathLength="1" d="M155 243 C111 248 89 188 130 164 C106 133 145 87 187 97 Q227 41 273 87 Q334 53 354 112 C402 109 432 160 390 216"/><path pathLength="1" d="M259 386 Q258 295 251 218 L224 166 M255 273 L300 187 L328 178 M258 351 Q199 247 171 193 M280 318 L355 232"/></g></svg></figure>
+<svg viewBox="0 0 500 500" class="drawing" aria-hidden="true"><g class="glass"><path pathLength="1" d="M190 450 Q265 461 352 448"/><path pathLength="1" d="M273 453 C261 432 263 375 263 340"/><path pathLength="1" d="M262 341 C199 334 171 266 137 190 Q250 171 367 188 C337 259 325 325 262 341 Z"/><path pathLength="1" d="M233 260 a8 8 0 1 1 0 .1 M263 299 a6 6 0 1 0 0 .1 M287 241 a10 10 0 1 1 0 .1 M254 220 a5 5 0 1 1 0 .1 M283 274 a5 5 0 1 1 0 .1"/></g></svg></figure>
 <div><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Чашка из ролика</p><h2>За что <em>пьём?</em></h2>
-<p>Видишь тонкую линию у края чашки? Проведи по ней взглядом к донышку. Выбери, что видишь, и я обведу узор.</p>
-<div class="chips" id="looks"><button aria-pressed="false" data-look="glass">Бокал</button><button aria-pressed="false" data-look="tree">Дерево</button><button aria-pressed="true" data-look="none">Без линий</button></div>
-<p id="note" aria-live="polite">«Ты мне что, шампанского в кофе налила?»</p>
-<div class="actions"><button class="button" id="compare">Узнать версию Миры</button><a class="under" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Открыть суфлёр</a></div>
+<p>А ты мне случайно шампанского в кофе не налила? Смотри, от самого края тянется ножка бокала. Вон и пузырьки пошли!</p>
+<p id="note">«За нас с тобой. И чтоб в следующий раз — за одним столом».</p>
+<div class="actions"><button class="button" id="compare">Посмотреть разбор</button><button class="under" id="traceDemo" aria-pressed="false">Показать контур</button></div>
 </div></div></section>
 <section class="stories shell" id="stories">
 <div class="storyintro"><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Истории за кофе</p><h2>Двадцать секунд<br><em>для себя</em></h2><p>В первом ролике Мира поднимает тост. Во втором тебе достанется одна из трёх чашек. Какую выберешь?</p><a class="under journal" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Сценарии и суфлёр</a></div>
@@ -372,345 +420,305 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 <a class="button" href="#cup">Рассмотреть чашку</a></div>
 </div></section>
 <section class="faqs" id="questions"><div class="shell pair"><div><p class="label">О разборе</p><h2>За чашкой <em>кофе</em></h2></div><div>
-<details open><summary>Кто такая бабушка Мира?</summary><p>Мира — вымышленная ведущая. Её портрет создан с помощью ИИ. С ней можно поиграть в ассоциации и поразмышлять о своём вопросе. Все истории подготовлены заранее.</p></details>
-<details><summary>Как выбираются образы?</summary><p>Первый образ можешь выбрать ты. Если нужна подсказка, страница смотрит, где на фото больше тёмных пятен. Так выбирается один из восьми образов. Для примеров мы подобрали образы вручную. Фигуры на снимке программа не распознаёт.</p><p>У Миры всегда есть второй взгляд на узор. В этой игре четыре темы и 32 готовые трактовки. Для каждой пары можно поменять образы местами.</p></details>
-<details><summary>Это предсказание?</summary><p>Это развлечение. Сравни, что откликается в каждой из двух историй. Какие решения принять, выбираешь ты.</p></details>
-<details><summary>Что происходит со снимком?</summary><p>Он открывается только в этом окне браузера. При перезагрузке страницы фото исчезает. Если скачиваешь карточку, в неё войдёт изображение чашки. Кнопка копирования берёт только текст.</p></details>
+<details open><summary>Кто такая бабушка Мира?</summary><p>Мира — вымышленная ведущая. Её портрет создан с помощью ИИ. За чашкой кофе она делится историями и задаёт вопросы, над которыми можно подумать.</p></details>
+<details><summary>Как Мира находит узор?</summary><p>Небольшая нейросеть в браузере ищет на снимке очертания 16 знакомых фигур. Она проверяет и тёмные следы гущи, и светлые просветы. Если удаётся найти один или два образа, Мира показывает их примерный контур.</p><p>Нейросеть училась на рисунках и нескольких чашках из примеров. Она может ошибаться, особенно при плохом свете. Тексты для каждого символа и темы написаны заранее.</p></details>
+<details><summary>Как лучше сфотографировать чашку?</summary><p>Сними одну чашку крупно, у окна, без вспышки. Расположи узор в центре и поверни фото так, как сама смотришь на гущу. Если рисунок слишком мелкий, попробуй кадр поближе.</p></details>
+<details><summary>Это предсказание?</summary><p>Это игра с ассоциациями. История Миры может подсказать тему для разговора, но будущее зависит от тебя.</p></details>
+<details><summary>Куда попадает фотография?</summary><p>Снимок обрабатывается на твоём устройстве. Страница не отправляет его на сервер. Если скачаешь карточку, в ней будет фото с обводкой. При копировании сохраняется только текст.</p></details>
 </div></div></section>
 </main>
 <main id="product" class="shell">
 <section id="start">
-<div class="pintro"><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Бесплатный разбор</p><h1>Твоя <em>чашка</em></h1><p>Возьми свой снимок или выбери чашку из ролика.</p></div>
+<div class="pintro"><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Бесплатный разбор</p><h1>Твоя <em>чашка</em></h1><p>Загрузи снимок или попробуй на одной из наших чашек.</p></div>
 <div class="workspace">
 <div class="uploadside">
 <input type="file" id="file" accept="image/*" hidden>
-<button type="button" class="drop" id="drop"><img id="preview" alt="Твоя чашка" hidden><span class="dropmain"><svg aria-hidden="true"><use href="#add"/></svg><strong>Загрузить фото</strong><span>Сними дно чашки у окна или перетащи снимок сюда.</span></span><span class="replace">Заменить фото</span></button>
-<p class="privacy"><svg aria-hidden="true"><use href="#lock"/></svg>Фото останется на твоём устройстве</p>
-<div role="status" id="message"></div>
-<div class="samples" aria-label="Чашки из ролика"><button data-cup="heart" aria-pressed="false"><img src="white.jpg" alt="">Молочная</button><button data-cup="moon" aria-pressed="false"><img src="green.jpg" alt="">Зелёная</button><button data-cup="branch" aria-pressed="false"><img src="red.jpg" alt="">Терракотовая</button></div>
-</div>
-<div class="controls"><h3>Что видишь в гуще?</h3>
-<div id="signs" class="chips"><button data-sign="auto" aria-pressed="true">Подскажи мне</button></div>
-<h3>О чём хочется спросить?</h3>
-<div id="themes" class="chips"><button data-theme="me" aria-pressed="true">Для себя</button><button data-theme="love" aria-pressed="false">Отношения</button><button data-theme="work" aria-pressed="false">Работа</button><button data-theme="choice" aria-pressed="false">Выбор</button></div>
-<button id="read" class="button wide">Узнать обе версии</button>
-<p class="fine">Если оставишь выбор мне, подскажу образ по тёмным пятнам. Это игра с 32 готовыми историями, без распознавания фигур.</p></div>
-</div></section>
+<button type="button" class="drop" id="drop"><img id="preview" alt="Твоя чашка" hidden><span class="dropmain"><svg aria-hidden="true"><use href="#add"/></svg><strong>Загрузить фото</strong><span>Сними узор крупно, при дневном свете.</span></span><span class="replace">Заменить фото</span></button>
+<p class="privacy"><svg aria-hidden="true"><use href="#lock"/></svg>Снимок останется на твоём устройстве</p>
+<div class="samples" aria-label="Примеры чашек">
+<button data-cup="toast" aria-pressed="false"><img src="toast.jpg" alt="">Из ролика</button>
+<button data-cup="white" aria-pressed="false"><img src="white.jpg" alt="">Белая</button>
+<button data-cup="green" aria-pressed="false"><img src="green.jpg" alt="">Зелёная</button>
+<button data-cup="red" aria-pressed="false"><img src="red.jpg" alt="">Рыжая</button>
+</div></div>
+<div class="controls">
+<div class="signature"><img src="mira.jpg" alt=""><div><p class="label">Бабушка Мира</p><h3>О чём погадаем?</h3></div></div>
+<div id="themes" class="chips" role="group" aria-label="Тема разбора"><button data-theme="me" aria-pressed="true">Обо всём</button><button data-theme="love" aria-pressed="false">Любовь</button><button data-theme="work" aria-pressed="false">Работа</button><button data-theme="money" aria-pressed="false">Деньги</button></div>
+<button id="read" class="button wide">Узнать, что увидела Мира</button>
+<div role="status" id="message" aria-live="polite"></div>
+<p class="fine">Нейросеть поищет знакомые очертания в гуще. Мира обведёт их на фото и расскажет, что они могут означать.</p>
+</div></div></section>
 <section id="result" hidden><div class="result-grid">
-<div class="chosen"><img id="resultphoto" alt="Чашка для разбора"><button class="under" id="reset">Взять другую чашку</button></div>
-<article><p id="topicline" class="label"></p><h1 id="symbol" tabindex="-1"></h1><p id="intro"></p><blockquote id="ask"></blockquote>
-<div class="second"><div class="signature"><img id="tiny" alt=""><div><p class="label">Версия Миры</p><h2 id="other"></h2></div></div><p id="story"></p></div>
-<div class="actionbox"><span class="label">Попробуй сегодня</span><p id="act"></p></div>
-<div class="adjust"><button class="under" id="swap">Поменять образы местами</button><button class="under" id="retry">Изменить выбор</button></div>
-<div class="actions"><button id="save" class="button">Скачать карточку</button><button id="copy" class="under">Скопировать текст</button><a id="rehearse" class="under" href="scripts.html?story=1&amp;lang=ru&amp;v=toast" hidden>Суфлёр к ролику</a></div>
-<p class="fine">В карточке будет фото чашки. Копируется только текст.</p><p id="notice" role="status"></p><textarea id="manual" hidden readonly aria-label="Текст для копирования"></textarea>
+<div class="chosen"><div class="shot" id="shot"><img id="resultphoto" alt="Моя чашка"><svg id="ink" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+<div class="imageactions"><button class="under" id="toggleInk" aria-pressed="true">Скрыть контур</button><button class="under" id="reset">Другая чашка</button></div></div>
+<article><div class="signature headshot"><img src="mira.jpg" alt=""><p id="topicline" class="label"></p></div>
+<div id="tabs" role="group" class="chips" aria-label="Найденные образы" hidden></div>
+<h1 id="symbol" tabindex="-1"></h1><p id="intro"></p><blockquote id="story"></blockquote>
+<div class="actionbox"><span class="label" id="askLabel">За чашкой кофе</span><p id="act"></p></div>
+<div class="adjust"><button class="under" id="retry">Сменить тему</button><button class="under" id="speak" hidden>Послушать</button></div>
+<div class="actions"><button id="save" class="button">Скачать карточку</button><button id="copy" class="under">Скопировать текст</button></div>
+<p class="fine">На карточке будет твоё фото с контуром. Копируется только текст.</p><p id="notice" role="status"></p><textarea id="manual" hidden readonly aria-label="Текст для копирования"></textarea>
 </article></div></section>
 </main>
-<footer><div class="shell"><a href="#top" class="brand"><svg aria-hidden="true"><use href="#brand"/></svg>Чашка на двоих</a><span>Игра с ассоциациями · 32 кофейные истории</span><a class="under" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Суфлёр</a><a class="under" href="#questions">Как это работает</a></div></footer>
+<footer><div class="shell"><a href="#top" class="brand"><svg aria-hidden="true"><use href="#brand"/></svg>Чашка на двоих</a><span>Гадание для развлечения</span><a class="under" href="#questions">Как это работает</a></div></footer>
 <dialog id="player" aria-label="Кофейная история"><button aria-label="Закрыть" id="close">×</button><video controls playsinline preload="none"></video><button id="after">Выбрать чашку</button></dialog>
-<script>window.READINGS = {
-  glass: {"name":"Бокал","intro":"Тонкая ножка у края чашки, а выше — россыпь пузырьков. Бокал в гуще — к встрече. За нас с тобой! И чтоб в следующий раз — за одним столом.","topics":{"love":["Бокал в гуще — к встрече. Знаешь, за что я выпью? За нас с тобой. И чтоб в следующий раз — за одним столом.","Предложи тому, по кому скучаешь, выпить вместе кофе. Назови день, когда у тебя есть время.","Кого хочется увидеть по другую сторону стола?"],"work":["Как-то раз мы с подругой допоздна готовили её первую выставку. Утром пили кофе среди коробок и чокнулись бумажными стаканчиками. Вот тот кофе я до сих пор помню.","Напиши тому, кто помог тебе закончить дело. Вспомни одну конкретную мелочь, за которую хочется сказать спасибо.","С кем ты разделишь радость от последнего удачного дела?"],"me":["Я держала в шкафу два красивых бокала для особого случая. А сегодня налила в один вишнёвый компот. Пятница, я дома, компот удался. Мне хватило трёх поводов.","Достань любимую посуду и придумай короткий тост за себя.","За что сегодня можно поднять бокал в твою честь?"],"choice":["Представь, что год прошёл и мы опять сидим на этой кухне. Ты поднимаешь бокал и смеёшься. Наконец-то решилась! Ну-ка, расскажи, на что?","Примерь к каждому варианту тост «Как же я рада, что тогда…». Какой хочется договорить?","Какой выбор тебе захочется отпраздновать через год?"]}},
-  tree: {"name":"Дерево","intro":"У самого края виден ствол, а ближе к донышку он расходится на веточки. Мне вспоминается яблоня, под которой мы ставили стол на лето.","topics":{"love":["У нас под яблоней стоял стол на четверых. Когда приходили гости, дед выносил длинную скамейку. И всегда оказывалось, что можно ещё немножко подвинуться.","Вспомни, с кем вы раньше часто сидели за одним столом. Отправь этому человеку пару тёплых слов.","Кого ты позовёшь посидеть под этим деревом?"],"work":["На нашей яблоне одна ветка плодоносила раньше всех. Пока я ждала, когда поспеет весь урожай, первые яблоки уже падали в траву.","Покажи кому-нибудь одну готовую часть своей работы и спроси, что в ней пригодилось.","Какую часть дела ты уже можешь показать?"],"me":["Летом я ставлю стул в тень под деревом. Через полчаса тень уходит в сторону. Тогда я просто переставляю стул. Иногда для удобства хватает такого маленького движения.","Выбери место, где тебе хорошо сидится. Проведи там время, пока пьёшь кофе.","Где тебе легче всего перевести дух?"],"choice":["Видишь развилку? В детстве я выбирала ветку, на которую могла поставить ногу. С неё уже было видно, куда тянуться дальше.","Для каждого варианта придумай по одному действию на десять минут. Попробуй то, которое больше увлекает.","С какой ветки тебе хочется начать?"]}},
-  path: {
-    name: 'Тропинка',
-    intro: 'Тропинка для меня — продолжение истории, которое пока прячется за поворотом.',
-    topics: {
-      love: [
-        'На узкой тропинке приходится то замедляться, то догонять друг друга. Мне в этом видится простая нежность. Иногда достаточно заметить чужой темп и спросить, удобно ли сейчас идти рядом.',
-        'Предложи близкому человеку короткую прогулку и дай ему выбрать маршрут.',
-        'В какие моменты вам особенно легко подстроиться друг под друга?'
-      ],
-      work: [
-        'Тропинку через траву прокладывают те, кто ходит здесь каждый день. Я бы посмотрела, в какой части твоей работы уже есть такой короткий путь, знакомый до самых мелких деталей.',
-        'Запиши свой способ справиться с одной повторяющейся задачей в трёх коротких пунктах.',
-        'Какую маленькую хитрость тебе стоило бы показать тому, кто только начинает?'
-      ],
-      me: [
-        'Есть тропинки, на которые сворачиваешь ради запаха сосен или красивого окна за оградой. Мне хочется оставить в сегодняшнем дне место для такого маленького отступления от маршрута из чистого любопытства.',
-        'Пройди один знакомый квартал по другой стороне улицы и найди деталь, которая раньше ускользала от внимания.',
-        'Ради чего тебе приятно немного удлинить дорогу домой?'
-      ],
-      choice: [
-        'У развилки мы часто представляем самый красивый вид в конце каждой дороги. А мне любопытно, каково будет идти по ней в обычный вторник, когда первое впечатление уже прошло.',
-        'Опиши утро вторника для каждого варианта. Начни с того, где ты просыпаешься и что делаешь после завтрака.',
-        'Какое из этих утр тебе хочется прожить несколько раз подряд?'
-      ]
-    }
-  },
-  branch: {
-    name: 'Ветка',
-    intro: 'Ветка напоминает мне о том, как из одного знакомого дела вырастает что-то совсем своё.',
-    topics: {
-      love: [
-        'На одной ветке листочки поворачиваются к свету по-разному. Мне нравится думать, что и у близких людей может быть по любимому занятию, о котором потом так интересно слушать за ужином.',
-        'Спроси близкого человека, чем он сейчас увлечён и что в этом самое занятное.',
-        'Какое новое увлечение тебе хотелось бы однажды разделить с кем-то близким?'
-      ],
-      work: [
-        'От большой ветки отходит совсем тонкий побег. Так бывает с идеей, которая родилась по ходу другого проекта и осталась где-то на полях блокнота. Интересно, какой она покажется сегодня.',
-        'Открой старые заметки и выбери одну незавершённую мысль для десятиминутного наброска.',
-        'Какая из твоих побочных идей заслуживает собственного места в календаре?'
-      ],
-      me: [
-        'На срезе веточки годы умещаются в нескольких тонких колечках. Мне стало любопытно, что в твоём сегодняшнем дне даётся так легко, хотя когда-то этому пришлось учиться с самого начала.',
-        'Вспомни свой первый опыт в знакомом деле и запиши, что с тех пор стало получаться легче.',
-        'За какой незаметный навык ты сегодня можешь себя поблагодарить?'
-      ],
-      choice: [
-        'Две веточки могут расти из одной точки. Если два варианта одинаково притягательны, мне хочется проследить их до самого основания и понять, какое общее желание стоит за каждым из этих вариантов.',
-        'Для каждого варианта дважды допиши «Мне это важно, потому что…». Посмотри, где ответы похожи.',
-        'Можно ли дать себе то, чего ты ищешь в обоих вариантах, уже сейчас?'
-      ]
-    }
-  },
-  moon: {
-    name: 'Полумесяц',
-    intro: 'Полумесяц похож на приоткрытую занавеску, за которой ещё столько всего интересного.',
-    topics: {
-      love: [
-        'Глядя на полумесяц, легко мысленно дорисовать круг. С чужими словами мы порой поступаем так же. Я бы оставила немного места для того, что человек сам захочет тебе рассказать.',
-        'Вспомни одну неоднозначную фразу и придумай спокойный вопрос, которым можно уточнить её смысл.',
-        'Что в этой истории ты знаешь наверняка, а что пока только представляешь?'
-      ],
-      work: [
-        'Даже тонкой светлой дуги хватает, чтобы узнать луну. Мне нравится эта мысль для начала большого дела. Иногда одного хорошо сделанного фрагмента достаточно, чтобы показать другим, какой будет вся задумка.',
-        'Выбери один фрагмент проекта, который можно показать за минуту, и подготовь только его.',
-        'По какой детали человек сразу поймёт, что тебе хотелось создать?'
-      ],
-      me: [
-        'Тонкий месяц лучше всего замечаешь, когда выходишь из ярко освещённой комнаты. Бывает, что и для приятного вечера достаточно немного приглушить свет и дать глазам привыкнуть к мягким сумеркам.',
-        'Сегодня вечером устрой себе десять минут у окна с тёплой чашкой и выключенным экраном.',
-        'Чему хочется уделить внимание, когда вокруг становится тише?'
-      ],
-      choice: [
-        'Луна понемногу меняет очертания каждую ночь. Если с решением можно не торопиться, мне интересно понаблюдать, как меняется взгляд на него. Утром и вечером один и тот же вопрос порой звучит по-разному.',
-        'Запиши свой ответ сегодня и вернись к вопросу после завтрака, прежде чем перечитать запись.',
-        'Какая часть твоего ответа сохранилась, хотя настроение успело измениться?'
-      ]
-    }
-  },
-  wave: {
-    name: 'Волна',
-    intro: 'Волна для меня — знакомая мелодия, в которой после каждой сильной ноты есть пауза.',
-    topics: {
-      love: [
-        'У моря можно долго сидеть рядом молча и всё равно чувствовать, что вы вместе. Мне кажется, у каждого есть свой способ показать такое спокойное присутствие в самом обычном дне.',
-        'Вспомни маленький жест заботы, который тебе особенно приятен, и расскажи о нём близкому человеку.',
-        'В какой момент тебе бывает хорошо рядом с человеком даже без разговора?'
-      ],
-      work: [
-        'Если понаблюдать за морем, видно, как волны приходят целыми сериями. С вниманием бывает похоже. Одни часы словно созданы для сложной задачи, в другие легко разобрать целый десяток мелочей.',
-        'Заметь, в какой час сегодня легче всего сосредоточиться, и оставь на завтра в это время одно важное дело.',
-        'Какое занятие тебе хочется отдать самому ясному часу своего дня?'
-      ],
-      me: [
-        'После волны на песке остаются маленькие ракушки. Я иногда так же перебираю вечером прошедший день и выбираю из него одну подробность, которую было бы жалко забыть к утру.',
-        'Сохрани в заметках одну сегодняшнюю мелочь, которая заставила тебя улыбнуться.',
-        'Какой звук, запах или цвет тебе хочется унести из этого дня?'
-      ],
-      choice: [
-        'Волна оставляет на песке тонкую полоску пены. Мне эта линия напоминает о собственных границах. Выбирая новое занятие, полезно заранее решить, сколько места в твоём расписании ему можно отдать.',
-        'Прикинь, сколько часов в неделю получится выделить на каждый вариант, сохранив время на отдых.',
-        'Где для тебя проходит граница между приятным увлечением и ещё одной обязанностью?'
-      ]
-    }
-  },
-  key: {
-    name: 'Ключ',
-    intro: 'Ключ мне напоминает о маленьком вопросе, с которого порой открывается целая история.',
-    topics: {
-      love: [
-        'На большой связке легко перепутать два похожих ключа. Так и с поддержкой. Одному человеку хочется поразмышлять вместе, другому достаточно, чтобы его выслушали и налили ещё немного горячего кофе.',
-        'В следующем разговоре попробуй спросить «Хочешь, я просто послушаю или подумаем вместе?»',
-        'А какая поддержка была бы особенно кстати лично тебе сегодня?'
-      ],
-      work: [
-        'В старом доме к каждой двери свой ключ. Если дело застопорилось, я бы попробовала назвать его самую непонятную часть одним точным вопросом. С ним проще найти того, кто подскажет.',
-        'Сформулируй один вопрос о задаче так, чтобы на него можно было ответить в двух предложениях.',
-        'Какое уточнение позволит тебе продолжить работу уже сегодня?'
-      ],
-      me: [
-        'Есть особенное чувство, когда поворачиваешь ключ в двери и наконец оказываешься дома. Интересно, что создаёт его для тебя. Может быть, знакомый запах, мягкий свет или возможность сразу разуться.',
-        'Выбери одну деталь, которая даёт тебе ощущение дома, и добавь её в свой сегодняшний вечер.',
-        'Что помогает тебе почувствовать себя дома даже в новом месте?'
-      ],
-      choice: [
-        'Выбирая ключ от новой двери, мне хочется знать, как она открывается изнутри. Иногда готовность попробовать появляется, когда понятно, сколько времени займёт проба и как её можно будет завершить.',
-        'Наметь короткий пробный срок и запиши, по каким признакам решишь, хочется ли продолжать.',
-        'Какой вариант ты охотнее попробуешь, если заранее договоришься с собой о дате пересмотра?'
-      ]
-    }
-  },
-  heart: {
-    name: 'Сердце',
-    intro: 'Сердце в чашке похоже на подпись от руки в конце длинного письма.',
-    topics: {
-      love: [
-        'Слово «люблю» порой прячется в самых будничных фразах. «Я оставила тебе последний персик» или «Захвати мою куртку, там ветер». Мне кажется, у каждой пары близких людей есть свой маленький словарь нежности.',
-        'Вспомни одну такую фразу и скажи человеку, почему тебе было приятно её услышать.',
-        'По каким простым словам ты узнаёшь, что о тебе подумали?'
-      ],
-      work: [
-        'Я бы поискала в рабочем дне тот момент, когда особенно приятно видеть результат. Может быть, кто-то впервые разобрался в сложной вещи или взял в руки то, что когда-то было твоей идеей.',
-        'Запиши одну недавнюю рабочую сцену, которую хочется повторить, и выдели самое приятное в ней.',
-        'Ради какой части своего дела хочется снова пройти через скучные мелочи?'
-      ],
-      me: [
-        'К любимому человеку легко проявить внимание по мелочам. Мы запоминаем, как он пьёт кофе, выбираем ему на рынке спелые фрукты. Мне хочется, чтобы сегодня такая забота досталась и тебе.',
-        'Приготовь себе любимый напиток именно так, как тебе нравится, и выбери для него самую красивую чашку.',
-        'Какую твою маленькую прихоть хорошо знает человек, с которым тебе уютно?'
-      ],
-      choice: [
-        'Представь, что оба решения одинаково понравятся всем, кто тебе дорог. Можно на минуту отложить объяснения и прислушаться к первой собственной реакции. Мне любопытно, какое желание тогда прозвучит отчётливее.',
-        'Закончи на бумаге две фразы «Я хочу…» и «Мне важно сохранить…». Прочитай их рядом.',
-        'В каком варианте найдётся место для обоих ответов?'
-      ]
-    }
-  }
-};
-
+<script>
 (()=>{
 'use strict';
+function createVision(shapes,packed) {
+ const ids=Object.keys(shapes);
+ const [w0,b0,w1,b1,w2,b2]=packed.map(([s,b64])=>Float32Array.from(atob(b64),c=>{let v=c.charCodeAt(0);return s*(v>=128?v-256:v)}));
+ const a=new Float32Array(b0.length),b=new Float32Array(b1.length),score=new Float32Array(b2.length),patch=new Float32Array(256);
+ function layer(x,w,b,y,sign=1,last=false){
+  y.set(b);let n=y.length;
+  for(let i=0;i<x.length;i++){const t=x[i]*sign;if(!t)continue;for(let j=0,k=i*n;j<n;j++,k++)y[j]+=w[k]*t}
+  if(!last)for(let j=0;j<n;j++)if(y[j]<0)y[j]=0
+ }
+ function infer(sign){
+  layer(patch,w0,b0,a,sign);layer(a,w1,b1,b);layer(b,w2,b2,score,1,true);
+  let k=0;for(let i=1;i<score.length;i++)if(score[i]>score[k])k=i;
+  if(!k)return null;
+  let sum=0;for(const z of score)sum+=Math.exp(z-score[k]);
+  if(sum>1.55)return null;
+  return [ids[k-1],1/sum,Math.min(14,score[k]-Math.max(...score.filter((v,i)=>i!==k)))]
+ }
+ return function detect({data,width:W,height:H}) {
+  const N=W+1,I=new Float64Array((H+1)*N),min=Math.min(W,H);
+  let ink=0,paper=0,coffee=0,valid=0;
+  for(let y=0;y<H;y++){
+   let row=0;
+   for(let x=0;x<W;x++){
+    let j=(y*W+x)*4,r=data[j],g=data[j+1],b=data[j+2],v=(r+2*g+b)*.25;
+    if((x-W/2)**2+(y-H/2)**2<min*min*.22){valid++;if(v<100)ink++;if(v>128)paper++;if(r>b+9&&r>g-5&&g>b-8&&v<175)coffee++}
+    row+=v;I[(y+1)*N+x+1]=I[y*N+x+1]+row
+   }
+  }
+  if(ink<valid*.008||paper<valid*.025||coffee<valid*.016)return [];
+  const bucket=[];
+  function inspect(x,y,w,h){
+    const l=Math.round(x-w/2),top=Math.round(y-h/2);if(l<0||top<0||l+w>W||top+h>H)return;
+    let i=0,sm=0,ss=0;
+    for(let cy=0;cy<16;cy++){
+     const y1=top+Math.round(h*cy/16),y2=top+Math.round(h*(cy+1)/16),up=y1*N,dn=y2*N;
+     for(let cx=0;cx<16;cx++){
+      const left=l+Math.round(w*cx/16),right=l+Math.round(w*(cx+1)/16);
+      const v=(I[dn+right]-I[up+right]-I[dn+left]+I[up+left])/((right-left)*(y2-y1));
+      sm+=v;ss+=v*v;patch[i++]=v
+     }
+    }
+    const avg=sm/256,sd=Math.sqrt(Math.max(0,ss/256-avg*avg));
+    if(sd<23||avg<26||avg>231)return;
+    for(let i=0;i<256;i++)patch[i]=(patch[i]-avg)/sd;
+    for(const sign of [-1,1]){
+     const p=infer(sign);if(!p)continue;
+     bucket.push({id:p[0],x,y,w,h,sign,p:p[1],margin:p[2],sd})
+    }
+  }
+  for(const z of [.235,.31,.405,.512,.62,.75,.9]){
+   const w=Math.round(min*z);
+   for(const ratio of [.78,1,1.235]){
+    const h=Math.round(w*ratio),step=Math.max(6,w*.104);
+    for(let i=-Math.floor(.325*min/step);i<=.325*min/step;i++)
+    for(let j=-Math.floor(.43*min/step);j<=.43*min/step;j++){
+      if((i*i+j*j)*step*step>min*min*.205)continue;
+      inspect(W/2+i*step,H/2+j*step,w,h)
+    }
+   }
+  }
+  const sq=x=>x*x;
+  const accepted=[];
+  for(const c of bucket){
+    if(c.p<.963)continue;
+    let support=0,xc=0,yc=0,wc=0,hc=0;
+    for(const t of bucket)if(t.id===c.id&&t.sign===c.sign){
+     const dist=sq((t.x-c.x)/c.w)+sq((t.y-c.y)/c.h)+.39*(sq((t.w-c.w)/c.w)+sq((t.h-c.h)/c.h));
+     if(dist>.139)continue;
+     const m=Math.exp(-18*dist)*t.p*(.2+.8*t.margin/14);support+=m;
+     xc+=t.x*m;yc+=t.y*m;wc+=t.w*m;hc+=t.h*m
+    }
+    const rank=(c.margin*.52+5.8*Math.log1p(support)+4*c.w/min+Math.min(2,c.sd/36)-8*Math.hypot((c.x-W/2)/min,(c.y-H/2)/min));
+    accepted.push({id:c.id,rank,support,margin:c.margin,sign:c.sign,x:xc/support/W,y:yc/support/H,w:wc/support/W,h:hc/support/H})
+  }
+  const results=[];
+  for(const t of accepted.sort((a,b)=>b.rank-a.rank)){
+   if(t.rank<18.25||t.support<3.1)continue;
+   if(results.some(s=>s.id===t.id||Math.hypot((s.x-t.x)/(s.w+t.w),(s.y-t.y)/(s.h+t.h))<.43))continue;
+   if(results.length&&t.rank<Math.max(14,.72*results[0].rank))continue;
+   results.push(t);if(results.length===2)break
+  }
+  return results
+ }
+}
+const shapes={"heart":["Сердце","M50 88 C41 77 9 57 9 35 C9 13 36 4 50 27 C64 4 91 13 91 35 C91 57 59 77 50 88Z",1],"moon":["Полумесяц","M69 12 C32 7 28 82 73 85 C52 100 13 85 13 52 C13 19 41 2 69 12Z",1],"tree":["Дерево","M33 90 Q56 81 41 63 Q29 49 48 39 L45 25 L34 11 M45 27 L57 13 M42 43 Q22 25 12 38 M26 34 L19 18 M44 58 Q65 53 73 36 L88 28 M71 39 L74 18 M56 53 Q73 56 85 50 M46 74 L71 66 L87 56 M46 76 L60 91",0],"glass":["Бокал","M12 12 Q50 8 88 12 C80 29 73 51 50 56 C27 51 20 29 12 12 Z M50 56 L51 89 M25 89 Q51 92 77 89",0],"peak":["Гора","M9 85 L29 40 L37 50 L56 13 L91 85 M43 39 L52 47 L59 36 L68 42",0],"leaf":["Лист","M20 79 Q3 30 81 12 Q100 84 20 79Z M10 90 Q50 49 71 27 M40 59 L40 37 M48 51 L70 51",1],"star":["Звезда","M50 8 L61 36 L92 38 L68 57 L76 88 L50 71 L24 88 L32 57 L8 38 L39 36Z",1],"wave":["Волна","M9 64 Q22 16 50 48 T91 35 M10 80 Q23 37 50 67 T90 51",0],"home":["Дом","M7 46 L50 11 L93 46 M18 38 L18 88 L82 88 L82 38 M42 87 L42 61 L60 61 L60 87",0],"fish":["Рыбка","M9 50 Q36 9 69 44 L90 23 L90 77 L69 56 Q36 91 9 50Z M26 46 L27 46 M60 43 Q51 50 60 58",1],"key":["Ключ","M34 42 A18 18 0 1 1 42 34 L89 81 L79 91 L67 79 L61 85 L52 76 L59 69Z",1],"flower":["Цветок","M37 27 C30 3 70 3 63 27 C84 6 103 43 75 47 C104 60 82 91 63 72 C70 99 30 99 37 72 C16 91 -4 60 25 47 C-3 43 16 6 37 27Z M42 49 A8 8 0 1 1 58 49 A8 8 0 1 1 42 49",1],"crown":["Корона","M17 81 L9 23 L32 48 L50 12 L68 48 L91 23 L83 81Z M17 69 H83",1],"fork":["Развилка","M16 13 Q24 36 51 51 Q73 36 84 13 M51 51 Q43 66 53 89",0],"boat":["Парусник","M10 72 L90 72 L77 88 L25 88Z M53 72 L53 9 L17 61 L53 61 M60 25 L82 60 L60 60Z",0],"hourglass":["Песочные часы","M16 10 H84 Q84 30 50 50 Q16 70 16 90 H84 Q84 70 50 50 Q16 30 16 10Z",0]};
+const words={"glass":["тонкая ножка и широкая чаша над ней","Бокал в гуще — к встрече. Знаешь, за что я выпью? За нас с тобой. И чтоб в следующий раз — за одним столом.","Кого тебе давно хочется позвать на кофе? Напиши сегодня, пока чашка ещё тёплая.","Мне кажется, тебе хочется побыть с кем-то вдвоём. Можно начать с простого «Я по тебе скучаю. Когда увидимся?»","Есть дело, которое давно пора отметить. С кем ты разделишь первый тост, когда всё получится?","А какой маленький праздник ты можешь устроить уже сейчас? У меня на такие случаи припасены две красивые чашки."],"heart":["две округлые дуги, которые сходятся внизу","У сердца в чашке два изгиба. Мне нравится думать, что один — это забота, которую мы отдаём, а другой — та, которую умеем принимать.","Вспомни, кто недавно предлагал тебе помощь. Может, самое время ответить «да»?","Есть слова, которые приятнее услышать в самый обычный вторник. За что ты любишь человека, о котором сейчас подумала?","В какой момент рабочего дня ты забываешь посмотреть на часы? Пожалуй, этому делу стоит оставить побольше места.","На что тебе по-настоящему приятно тратить деньги? Вспомни одну покупку, которой до сих пор радуешься."],"moon":["узкая изогнутая полоска с двумя острыми концами","Месяц в чашке я читаю как начало. Пока виден только краешек того, что задумано. А ведь и его хватает, чтобы ночью найти дорогу домой.","Чему в твоей жизни нужно ещё немного времени? Оставь место и для приятной неожиданности.","У нового чувства свой темп. Если что-то хочется узнать, задай один тёплый вопрос и дай человеку время ответить.","Покажи кому-нибудь маленькую часть своей задумки. Любопытно, какую деталь заметят первой.","Выбери одно небольшое желание. Какой первый шаг к нему поместится в этот месяц?"],"tree":["ствол, от которого расходятся тонкие ветви","Дерево напоминает мне, откуда берутся силы. У нашей яблони половина корней уходила к соседям. Как и половина яблок, между прочим.","У кого ты научилась чему-то важному? Расскажи об этом человеку, если он рядом.","Я бы поставила под этим деревом стол на двоих. Какая маленькая традиция могла бы появиться у вас за этим столом?","Присмотрись к ветке, на которой уже есть почки. Какой навык тебе хочется развивать дальше?","Что из того, что ты уже умеешь, приносит тебе пользу из года в год? Это тоже часть твоего достатка."],"peak":["ломаная линия с высокой вершиной","Гора в чашке — большая затея. Помню, в первый подъём я всё смотрела на вершину. А потом стала считать шаги до ближайшей сосны, и идти стало легче.","До какой «сосны» тебе хотелось бы дойти сегодня?","Если разговор кажется трудным, попробуй начать с одной фразы о том, что ты чувствуешь.","Какой небольшой результат покажет тебе, что дело сдвинулось с места?","Если цель кажется далёкой, какую небольшую часть пути к ней ты уже прошла?"],"leaf":["заострённый овал с тонкой прожилкой","Лист для меня — знак обновления. Когда у моего лимона появляется новый листочек, я несколько дней хожу на него поглядывать.","Какую маленькую перемену тебе хочется заметить в своём дне?","Можно принести в привычную встречу что-нибудь новое. Даже если просто пойти домой через незнакомый двор.","Какой способ работы тебе давно хотелось попробовать хотя бы раз?","Загляни в свои привычки. Какая маленькая трата всё ещё радует, а какая давно идёт по инерции?"],"star":["несколько лучиков, расходящихся от одной точки","Звёздочка в чашке — повод загадать желание. Самое интересное начинается в ту секунду, когда выбрать можно только одно.","Что пришло тебе в голову первым? Запиши, пока не передумала.","Представь идеальный вечер вдвоём. С какой его детали можно начать уже сегодня?","Чью работу ты недавно заметила и запомнила? Попробуй сказать этому человеку, что именно тебе понравилось.","На что ты копила в детстве? Мне интересно, как с тех пор изменились твои мечты."],"wave":["плавная линия, которая поднимается и снова опускается","Волна в чашке напоминает мне о ритме. За каждым шумным днём хорошо бы оставить хоть один тихий вечер.","Если бы сейчас можно было сбавить темп, от чего ты бы отдохнула первым делом?","Сколько времени вам сейчас хочется проводить вдвоём, а сколько каждому наедине с собой?","В какое время дня тебе легче сосредоточиться? Попробуй отдать этот час любимому делу.","Какие расходы приходят волнами? Иногда полезно просто заметить этот ритм."],"home":["крыша над двумя почти прямыми стенами","Дом в гуще — про своё место. У меня это уголок у окна, куда по утрам первым делом заглядывает солнце.","Что можно сделать сегодня, чтобы тебе стало чуть уютнее?","Какой запах для вас обоих означает «мы дома»? Может быть, сегодня стоит приготовить именно это.","Какая мелочь на твоём рабочем месте помогает тебе собраться?","Что из того, что есть дома, каждый день экономит тебе силы?"],"fish":["вытянутый силуэт с маленьким хвостом","Рыбка в чашке — мимолётная возможность. Она мелькнула, а ты уже успела заметить, в какую сторону ей хочется плыть.","Какая недавняя идея всё ещё вызывает у тебя любопытство?","Вспомни приглашение, на которое хотелось ответить, но всё было некогда. Оно ещё в силе?","О каком деле ты однажды услышала мельком, а потом ещё долго вспоминала?","Если предложение кажется заманчивым, что тебе хотелось бы уточнить, прежде чем ответить?"],"key":["круглая головка и длинная линия с зубчиком","Ключ в чашке — к разгадке. У меня дома целая связка старых ключей. И всё-таки нужный я узнаю на ощупь.","Какой вопрос тебе давно пора задать вслух?","Иногда ключ к разговору — простое «А как тебе было тогда?» С кого хотелось бы начать?","Кто уже решал похожую задачу? Может, хватит короткого разговора за кофе.","Какую одну цифру тебе нужно узнать, чтобы стало понятнее, во что обойдётся задумка?"],"flower":["маленькая серединка в окружении лепестков","Цветок я читаю как знак внимания. Иногда одна ромашка в стакане на кухне радует целую неделю.","Какую красоту ты сегодня чуть не пропустила?","Вспомни, что любит близкий человек. Какая мелочь скажет ему «я помню»?","Чей незаметный труд сегодня сделал твой день легче? Скажи об этом парой слов.","Какое удовольствие обходится тебе совсем недорого, а настроение меняет надолго?"],"crown":["три зубца над ровным основанием","Корона в чашке — к признанию. Вот только для начала я бы предложила самой себе сказать «Как же здорово у меня получилось!»","За какое недавнее дело ты гордишься собой?","Какое качество в себе тебе особенно хочется показать любимому человеку?","Назови своё последнее достижение, не добавляя в конце «ничего особенного».","Какая часть твоего труда часто остаётся незаметной, когда речь заходит о его цене?"],"fork":["две дорожки, которые начинаются в одной точке","Развилка в чашке — к выбору. У каждой дорожки есть начало. Иногда достаточно пройти по одной до первого поворота, чтобы понять, хочется ли дальше.","Какой вариант можно попробовать на один день?","О чём вы оба мечтаете, даже если представляете путь к этому по-разному?","Какой маленький опыт помог бы тебе сравнить два направления?","Что тебе важнее сохранить при этом выборе — время, удобство или запас денег?"],"boat":["парус над узкой лодочкой","Парусник в чашке — к перемене обстановки. Знаешь, я однажды устроила себе путешествие, просто сев в автобус до конечной.","Куда бы ты отправилась, если бы у тебя освободилось одно утро?","Предложи близкому человеку свидание там, где вы ещё ни разу не были.","С кем было бы интересно отправиться в новое дело? Какая роль досталась бы каждому?","Представь маленькое путешествие. На что в нём тебе особенно хочется оставить деньги?"],"hourglass":["две широкие части и узкая перемычка посередине","Песочные часы — про время, которое принадлежит тебе. Перевернёшь их, и несколько минут можно просто смотреть, как бежит песок.","На что ты потратишь пятнадцать свободных минут без телефона?","Когда вы в последний раз спокойно разговаривали, никуда не торопясь?","Какому делу ты бы с радостью отдала первый час рабочего дня?","Какая покупка вернула тебе больше всего свободного времени?"]};
+const packed=[[0.005191626027226448,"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"],[0.0014161203289404511,"KOhEWCP9iqTK20Lw8yIT+Ai/+ikPJDMjy+wQ6hT38BYcEDUl7Nmx7BP9CffN+zVH/xcC/QAS7RU0KQcO0kz249XoJQ41F3//LwEr0i0SA7A86RYFJcZCODsZ9UEM8Wwe"],[0.005994470324367285,"BdPg/YkaygUWA73+Bf0L39oFKwLk9UNZ0B4hrf4TMyPozcwMHSkmDwruJCL4IOIr/QsBBUgE6BML4xTdJzAiLhvw/zslEBrXDewhCf/85ScB0Oad9/0DD8Mar/UI9gDBHirk8THSFyQC3Owh/hYkyCbhHQHTKPbQDBwEGA/nURnw20by/PMFCOsaF7POxdvgFwnvBA8L8sguIQ7i1QT2NBhLDfgC5/K3AgEFGgniS+Qy+ir0ABtH6gb7ATPoAaz81RHc++Hwu/09yRYOL/jnLvTqEwQP9+UCRM0QBd8PFOXxyjUMIvYc/OXi8+fmLR8vG6v5JwYUNu3xVQjh/BTxG/U7FeQi5QCx4y7/G/7UFvvt2v4g/9ou0gn4AtkD/db+7dQU+B4K9xjhIujY6CLt/9f75dkBCfX1yxjg5wci0v0O8dYB8fY7ACkeIPwH1PY+EgT5LwkCxP8TH7LpC77k9DsGAsMI9Rj10AEA7fGmHuEB4ur28hj90X8bC9wnH+Tg1ws/CiX8uQf0APUOBfgT5/D3/fTx8Q39NQ0yG/3b29Ii7ATd0ecD0/8eHfcQN+UJ/Qw1JM73HQPN+C/cD/ILCC/axe3IJQ4NCxf8+s8LDvEXCvIfBw4KJPwY7+HUExnXQRXbPt76/iPxBwMAMUP49hsPOgMA7QgE+vTb2g0uFgDEJjQw6Pz0LDD+7ujc/y4A5PdDGQwX6BP6IOQH9xLM5w35LN/qLhfkJRAHJCX/JepY208p/egBFvHi9MsCGhdByxg7IOoVGyz8PhTMDRn6ARFrEdTzBPDx5dor3yUhKxRG8uIL5v854wv2rwgvV8T9JDMOFvX++UHfBevysg4zA8ItQfwA7yoE/CcNIe35DzoIPRLOE8bFxR3yOvYlCPrNKRn9Ff3q7xTY8wL49RXe8eL3NiwXEhn9BOgA6P5G3QAR4fzbA/k+HwXp+xstFTfZEz32FxLTLv46IKgFN9j1AAQKGQz35RL8KyMv+Ov7/OoZC+YE9Mn/w+n7KBIo+CEHDNEqGRcm2+T5KSAT6w4ABQwCAygXLBsXHisFBh8M4nTwAPkE9QwO3gj77KrQ0NToGQ4L2SAB+MspIMoOGgfp2gwfHuvoOfP83BYK9CsdEusYBC9D5y8I7gH76xHpH/kEJhI5IuvxNjzKCAoD7+ABBgXGCw8qBvkgDhjY1eH9Jw3t/QMt+Aj5MAzRAf4gCBoLx9wf6e/qFADTAcUgCM8o9/UYIAXcSTYhwvwR/Q9JSDL9t+pO6xXo6dT/3voO8PLb+/vQ/OLpTE/uIR4FGQznAvEICu/wKckhEB0L0wnJyhrOOwjuLejqFQjoKucm/fQoJR71+jnYAhEQAB7sOxKytwgZ4yb9+uHQAxgSFQMV6An4Kwjk6w4MORP+CxkZ+v/OBOzyKfwNJcjXFO3hDR4sCBIDHin5Fg4WBQL9xQsvz8W4Dy4eWQ/7Nd3W+yHJ9+zz3BotJdgGJUvf5yHpDAAkBuUm4CQNLBr59fkQ2jAoJTYH6f/W6iQ6EOcY2tjh4tIa5MLqwAD/1xr44A3oGPMAAiL9DQXyMTYCHA/eABwA2Qrm/uMPFgYVDBof9hHm6N/3yQUDEujqGlMl4ejhEgDz1eLvChkXCkLmyub28xrABEv+DyQhCOFS+P/7DSwB0c/q+d8v3uv7/ifK+PcD+/K+DuDkMOsc5QARNxIaEQf+07w88eIZCB8Q4fa9CPXHLxYrDNsq5cfYGeoMGObYHw7rHS3V2vTqIQvQNR7qKw/i+hQI++UWChoLHPjXKSfr9UARHigY4R8GLffaHD/z7x0EA+jfBCpN++zs+gQRQxws2AsLKgr34BMX2QL2Kc0tFuQqwwIMO2YSETgC6P760gLnC/Ab3wvk1R0Q39r6xPXH8gzA+Sk58xrx5+7jOBcSB9sUFOLw1uHi7QEVsTDtB/8W3jcJSu33KjvkUvDs7vmyy00VDyAgChfo9CYM4PkRGQUPC/XwQgPMvxEbB+LnByHrJSUg+ATJFLHu2tLd4RDm5dMj7fQz8AYKG80T59ERtQf61iLxDCAc7hMNE972AQAqHQEJ7A4UETXvDhXu3wLz6SP26CYa8tm+5wzx6PInLxoh1VPY9UrvLQka4//25bspBCHzGModC9gfQ/pLH8jwDgsZavMW3SryF+4XLwsf4Azm9xTkAAzsze71BOv+Q//UGPYIXd/x7ggU4uIb8h8DENY68zJN+DQuCvfyCQv1PvbzEv4e6PbU3rLc40fd7RQYGh8lIfkRrAYNP0UW1+f9OeYg2BseE+8HINzjJSDR3gQaD/8EBe8I0t/lFaL+Axj9/RwEPRLq29WrRCMn5yfvEdkFFA0N4eUN7x/4+PUANQ3vFBX72//f1Qnq2wDv4+MjLicO9+fg5wX8B+Tb8vURCULs+uoQJg0sAD4QICQVFK0j3Bz9wBwC8/YU8Nbr8hcL/Bbr2R71CgD2FvXw7CsR9uHP8NLqPggu8s4PKTPfGtYnO+EO1hDm5gcVAgIG/dI9KwkE1uH1OhLvLf3n3gkp1Nr69RoLDAUK+UDy5h4NF+fOHq4nH/EM+ffo2DAOwtUbDhRBFjEg0TY9WBrg6PUSyhn+IBH09ijfCf0dDN6+Afco/PwKG0kG9RzcDw3dCBUsy7kO9QjpODbWDhwYCe8YGQkBwjoE1Ee41hz019DnCyMr7BIcMBgp/yvIDSbNsNg1P9MY5fzl/BDn/dsF7Cr0IQHg+wGwHgcL/v4M++YVEuzd7+wr/uwA6xT8/P/27goUMgLTEQWQHwwQ9yQkIREe/Pf25yc1H/b6J+cVFA/yACUI6k0dE8r16RQDLAcPOBspP+Ie8SL0IwQP8eQr/y3tFPgg2RH+BTT3Fgfzogn8/O0DN+8XBw/iCkAWBvH5/80PAefZAvbuJav0QAz2DRQREfPUyu7sytUBJP8R997X8wU5GeX4PSrbANYVMA7S8/rrzPUZHP8CM/jz0lf0Ax3j7EUZHz0HGyT3BO/0GM/9K8cfvDzz/kj10xEcDPIT1ikM9+/WCvPkHRU8N/wR3hMjKeIO2xcUHLsMJQwQFQb39+oiEOYAJWED8RT6CCThGPbv0ALC99JRKwAaA8c+DyfvEvUT0CfrHPvzDisDBQUFJfkbEOa+KOYD5wEeBxjwExkX99n2M/EPRDAoweMJKjXE2CEfEuLnQwrNIP0D+wvrE+Qf3PkgA/8CCjoU+NrZ5fkIQCUO3wbb3w/z5AAw1PIHA/P56Avv8jg+UxgAFBoj6gQKHvQTNyz45jsPBhTw3Q3tGfcsGOdI3tEB+/f7/RIG4Bf38f417A06AeIGBdMqBysQ7t/XDKkVDhYp8xzuGwQIzBkfAR/nFyMNGRMl388k7EQOQyQyJvT8/fXQMgklCO8V9t0Q9jAYLfYfKdnqv9q3MfgO6PgN/zLkFe7PDME1HdDwKhD9Hg7BADILNQDp/ucz9wII88vcAkcMHd7rEw8uydQAHeYGJPSy6ychIRHwJBX0BfQHDioHBfYhxvP99A0A6P/18Nf5+OES9Cni8Ojz/Qf6+CPSG/a7HzTI1x0c60ISGfMX/A4CJ/0EHgM0BBAuyxXoKuT17v3xBBv3FS4hAR0LPPYdHA4C5NkwBvcJJwAx+gcu8Q4aDaoGsv3nMNhG8s8EuQTk7dT7GgwrJ+bb4Qgd4A762Vng1xYwEDAPIDKdCf8mASQPC9cBrCoHAsurRN3WGBABDPIoDRQJ9gca3wwSISrhHOHU/xcWDcMZ+CAR+xob1hL2Dh8MB/E0JjQC/P3x5fj+/Sv8CePz0wwFJrUVXO0gBDni/fsOCibaFAfnu/kSDQjbIg7o3Rz2H8ob/fsPzAMKA/r8GxTSGhntIMAu9+jzIsvW9wUL+QxD/ygLCvLN7+vT3BDt2eQuJfvvOgnMVAbfBAfM6iH45zj5Nj89PN4SAv3v5MZCFyfXFSgmKt3x/QYV2+DlG+/z99TeNyQG5woHFAIAofbT9SAKE0HTFh0W99DnFPIUBPPMGtsS3RfrHs3EF8Hd8cb+EDHkBfgn/AvoCewtGRcENDkO7/Uo+MfV2AH1D7i53Dr57dH6wgDbSuvxYury9B3vFRwZBvAdBAYj/NP8/Sb9wuL79P4CBR+12Bu1sD4dt+vV+AwoId0J0AIwCRg4ARUUCi0A5iQKDvIODgT0GdL56dj4/RoCE9r08vwb0RwLDDTUFAwQExD/EuY+0BDx+tbZ+NXDOuITQAPaHukm6gknPjsW+CIo7jxRFhH53w4V/hgz/zLm5vYGxETmJ+bkA+f7xDwLDUYYNhAWLs/sIt/f7ykv+NURBQwK6Avk8xszAy32JyAGLzkBLAAj6ybxwuX/HN749vc8/O0YFvrlCjsKDxw19fk64zIFTSq/8gMQ4yoIGR69zfsTBgKpFwMSwP7qCzflI/UIGev9E+5Ks/XxAyz6x/gcIun/RBXGuc4JMPX6/UUN7/UC0k72sAb4+/cM8FUDEe/sKPwFCgvv80T8BAgmFe41EiYJ7w8xCt0MDNjq4zP/JA7/GuQO/dbi8xcYNCHx+PbhTs/S2vAB+NMazxjp2wn09O/f/BY06dPy8u8h70MEDjK9/N4F9RrWugsBFy4hEAgXJRbdzyvp/dIfDSkmJtk/Hvj5+AwYwSsM6CLhHAHX8x0bBBD94xXk6M0dBx4AAgwQEOwADOwfETIi4fw08PP59Sb/Ei8Msv7/EhniChcZ3yfw4tVULgcTJcTv2f+4HiXaMvHc+/QUESHU6iD4Gg4hJx0L2kjzIuUPFeowGeTPMjXv/fLPAP7s7wAw0SC/Rd75zsQD3+ok8Cjr9eoGCtEhH+wSFCso2D7xLQwO3yoVDewVLP3lBzDpECMS////xKoX+7IU2hIbOOT1Gw8E8Sf2JtX7CAjrCAgIADP4EPUv/h1CIvD7FLj46wDzOegRQ+ztXQXCFN8JDQzUAesX97UqGt//0fj/EAMPEVPdCtr5Fery7MMCFDrppBj5+wqpvgsa/OkK89cYSPgKGxqv7Skq7/noRQUbKNXw+dwhRfg20zAE+hzI8Qbj9dDkPSv8BhAe97sZECH168zq+t8XS9Tl/TsA/MwEChX25+sz7wIU5eMcBSASCMEj+gP64sbY+gkM4ngNDf7nLerwF/nGAQcn7DHjCSArC90HByb2EPTv8fTuLCFX/l3cRk/kNxSdM8Md4zLkKgoC6N4f/fkE4xLeMq7lTQfZMvENAQfoHvzZ/fTg/O/H80z96PcB9CcS1CHe/fr5/hf0+PjlDRsBAfbgIvLQF+obMA4FIiLLF+sPCBnm5dMtDBftL94VJAQM/i78AQgI9f7+F/oCKQUQRRXfGezvMOjdBAwdD9kXFvbsCAg+CuP6NQH8AR4jHecfMAcJDjXvDNUEBPPgQf1B+dr9Lyf38C4LIP/3Bg3+AjUi1OrWL/T7A+oHrh7sPfECMuQCLwLyAwsMNRziBrw0BjH65+oYJv3mzQMCFNkG0i3t+NEJJgs7FQ7cDg7aHCz9HMbK7iD9EDvJCSy9w7IGEt9IESUIAign7g4V7iPuLu3qCx8TIhHcKeMF/AcEP9Sppg4A9vPH8ya6GOrW8/UZ+P0H+NzRICrb4h0k0hz5AB1bJeLv+wAUHwP59gIP7OMl8kPrI/vz9+z3FBoI9xv3wNIhKBz96xPm8go18xvsGx09SODNKCM2/uThHDAHHQQTMPDmBhXGBufV9PX/FCP/WxASHkX38Q0B4xcaABMi+i3l5dneH+frpBoRHgn06g4M4+BAKxrYROEKDMkKtgwj88kQBgDcFQXO/g4rBSJAZPvw+uwOzC8JrcII0ATkI7Lc9fciN+jy8/nW9ygA7yEnDR3OH9b/ICUjCecC3/wCHTgTAdH/8uDmFh4F9O3wof8MA1ADFvn3IxETIubWIR4Z5c7AScoP+gw65w4m5xQHJs0wDdvRyeLu6k4BDe/9xfjvB2gZQRMc9MgIGBUDBfIA2NNGECPkzPGiCCYxBdwM9jIV/S4L4eUF4ufn3PQP9RjezSkTGwfA19j999McCRAwMhQbLRTl9/gaMSYa1wEVORUXqwQ+0w3638fvDrbpAQju6ekQ5ubxDhX03/HlGykF9hj7LxP6HRvzEQkV5xr9GQ71AT1Q9yMPKQXrCPjf/gtP"],[0.000893694581463933,"DlcLMDDd/x71G13Y8CkzKA0xEyMEESYRSzVC8Q5sKk9LLX8p62gBPfvqOyEMNEgX"],[0.007874159142374992,"A+ox1lLgA9/1ANA16dvcEDkBxPMH20sFG/4XuQfB8EbZDR/3HzTC2yMR0w75Hw0lCRHxCNi7/Cv52d8G++olD+IBBQv64bwGCiZP/vTU5v0VudO7KuXZ2e3eGBcUqf/3J+P80OdK+Kw7NyvGTAH48BED4fT6+ycO6P0i8/omEknTLR0GERPQxdQtLMrZOQyp7RwlIOjADvrRFQn5ntQB5Qj47BP9UNMGCg/uyOopKunRC/3+2S2d7CvJRPTv1wIF4d721yUL+Rfyzt3lFyXU8+vtHDrQKfYGI6i6KTNJ5eLyHArx6eUTEzLHzBMADgrICTUPIO8iAeiB3dTp4evP8Ogs8x0H9jDE17LxFSMu5crb8e/4NAPxBs1m7M48MdP1IgwmEuUOubnD2wfSvFokHwEPGfkCnDQNEu0d+iIgoQ72G9T//RhHH9r59w3mFeDw2R7POpnfHssoJAjn1hYJ79r1JPQ9CtU0E9cEEioUKyPdCNrW88IdIvMu68zpDyoZyAnW5MzC7cIfAfhP38qzyM8P6NLr2eQQ9PjPFNA2Gz8D+fAq6jXuNAAS80MC7BTW9QnpHc0YDuA+FDIHpvkARusW7u/157nZLSIY2iAF+vwT/dzy6NQsCuXeF/RHAQf47dA1CbvoN+/56ezW6tsJN/3b5+4I3wTSDNUCKaUdLSYqAvYy5uTb3dgSGSXi++oWDzEuEvDqujMx/97Z0RcKIBil6+LsD+Pr3B5K1Oc6BBnQ2AMayBwm5/s27ufjESEs4gsSD7O+qR/M+jEPEhAFK9XnRiT3HNnS49buFygc6i1M4wXxBCr4xAn78C7x+yXh3f/W4PoOAfkb4qT2yNsy9ef19wm9DwxWxSYiCxzKvb4gGiPyMNvJ7vv2BPzspyrt/hcV/hEIvf4ZHRzq2MA46C0HtTcK3/QV3t/lBigU8Q7Y/tsR8hzeBezW9UXEHyAkPr4Y+Ba7JSjYHyPtYScs89wAK+nhzT7BEizNwNv+/+zt0ynWN/Dr7BLrVBMAFQ3Htav6ExP4+AKjE/oGSRnavfsVzv3b+fX++SkTwg8p1/7kx+m8ywnl+vou59ApGwXU"],[0.000550904544070363,"Hw7qIqA2u39Q3eX43LfzwsY="]];
 const by=id=>document.getElementById(id),one=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
-const db=window.READINGS,names=Object.keys(db),titles={me:'Для себя',love:'Отношения',work:'Работа',choice:'Выбор'};
-const mate={glass:'tree',tree:'glass',path:'branch',branch:'path',moon:'wave',wave:'moon',key:'heart',heart:'key'};
-const intro={
- glass:db.glass.intro,
- tree:db.tree.intro,
- path:'За поворотом тропинки спрятано продолжение. Как раз столько, чтобы захотелось сделать ещё шаг.',
- branch:'У одной ветки десятки побегов. Знакомое дело может вдруг пустить росток в неожиданную сторону.',
- moon:'У месяца виден только краешек. Остальное можно спокойно разглядывать день за днём.',
- wave:'Волна оставляет на песке тонкую полоску. По ней ещё долго видно, докуда дошла вода.',
- key:'В связке звенят десятки ключей. Иногда для нужной двери хватает одного короткого вопроса.',
- heart:'Сердце похоже на подпись от руки в конце длинного письма. Его ставят там, где уже всё сказано.'
-};
-const preview=by('preview'),photo=by('resultphoto'),file=by('file'),drop=by('drop'),msg=by('message'),read=by('read'),player=by('player'),video=one('video');
-const films={1:'story1.mp4?v=toast',2:'story2.mp4'};
-let theme='me',sign='auto',seed='',sample='',src='',generation=0,first='',second='',look='none',film='1',suggested=false,shareText='';
-function write(id,str){by(id).textContent=str}
-function choose(key,val){all('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===val)))}
-function top(){window.scrollTo({top:0,behavior:'instant'})}
-function setSign(k){sign=k;choose('sign',k)}
-function setTheme(k){theme=k;choose('theme',k)}
-function setImage(url,k='',demo=false){
- src=url;seed=k;sample=demo?k:'';
- if(src){preview.src=src;preview.hidden=false}else{preview.hidden=true;preview.removeAttribute('src')}
- drop.classList.toggle('has',!!src);drop.classList.toggle('sample',!!sample);
- choose('cup',sample);msg.textContent='';read.disabled=false;read.textContent='Узнать обе версии';
- photo.removeAttribute('src');first='';second='';shareText='';write('notice','');by('manual').value='';by('manual').hidden=true
-}
+const detect=createVision(shapes,packed);
+const write=(k,t)=>{by(k).textContent=t};
+const themes={me:'Обо всём',love:'Любовь',work:'Работа',money:'Деньги'};
+const file=by('file'),drop=by('drop'),read=by('read'),preview=by('preview'),photo=by('resultphoto'),ink=by('ink'),player=by('player'),video=one('video');
+let requestId=0,source=null,results=[],active=0,theme='me',film='1',speaker=null;
+function choose(key,val){for(const b of all('[data-'+key+']'))b.setAttribute('aria-pressed',String(b.dataset[key]===val))}
+function stopVoice(){if(speaker){speaker=null;window.speechSynthesis.cancel()}write('speak','Послушать')}
 function route(){
- const key=location.hash.slice(1);
- const result=key==='reading'&&!!src&&!!first, app=key==='cup'||key==='reading';
+ stopVoice();
+ const key=location.hash.slice(1),isResult=key==='reading'&&results.length>0&&!!source,app=key==='cup'||key==='reading';
  document.body.dataset.route=app?'cup':'home';
- document.title=result?'Две версии · Чашка на двоих':app?'Твоя чашка · Чашка на двоих':'Чашка на двоих · Гадание на кофейной гуще';
- by('start').hidden=result;by('result').hidden=!result;
+ document.title=isResult?'Разбор Миры · Чашка на двоих':app?'Твоя чашка · Чашка на двоих':'Чашка на двоих · Гадание на кофейной гуще';
+ by('start').hidden=isResult;by('result').hidden=!isResult;
  if(!app&&['ritual','stories','questions','brew'].includes(key)){by(key).scrollIntoView();return}
- top();if(result)by('symbol').focus({preventScroll:true})
+ window.scrollTo({top:0,behavior:'instant'});if(isResult)by('symbol').focus({preventScroll:true})
 }
-function go(key){if(location.hash==='#'+key)route();else location.hash=key}
+function go(k){if(location.hash==='#'+k)route();else location.hash=k}
 window.addEventListener('hashchange',route);
-by('tiny').src=one('.portrait').src;
-const ideas={glass:'«Смотри, вот ножка бокала. Вон и пузырьки пошли!»',tree:'«А если это яблоня? Под ней как раз хватит места для столика на двоих».',none:by('note').textContent};
-all('[data-look]').forEach(b=>b.onclick=()=>{look=b.dataset.look;by('vision').dataset.see=look;choose('look',look);write('note',ideas[look])});
-by('compare').onclick=()=>{generation++;setImage(by('firstCup').src,'tree',true);setSign(look==='none'?'auto':look);setTheme('love');result()};
-all('[data-film]').forEach(b=>b.onclick=()=>{film=b.dataset.film;video.src=films[film];write('after',film==='1'?'За что пьём?':'Выбрать чашку');player.showModal();video.play().catch(()=>{})});
+by('traceDemo').onclick=()=>{
+ const on=by('vision').dataset.see!=='glass';by('vision').dataset.see=on?'glass':'none';
+ by('traceDemo').setAttribute('aria-pressed',String(on));write('traceDemo',on?'Скрыть контур':'Показать контур')
+};
+all('[data-film]').forEach(b=>b.onclick=()=>{film=b.dataset.film;video.src=film==='1'?'story1.mp4?v=toast':'story2.mp4';write('after',film==='1'?'За что пьём?':'Выбрать чашку');player.showModal();video.play().catch(()=>{})});
 by('close').onclick=()=>player.close();player.onclick=e=>{if(e.target===player)player.close()};
 player.onclose=()=>{video.pause();video.removeAttribute('src');video.load()};
-by('after').onclick=()=>{player.close();if(film==='2')go('cup');else go('ritual')};
-all('[data-theme]').forEach(b=>b.onclick=()=>setTheme(b.dataset.theme));
-names.forEach(k=>{const b=document.createElement('button');b.type='button';b.dataset.sign=k;b.textContent=db[k].name;b.setAttribute('aria-pressed','false');by('signs').append(b)});
-all('[data-sign]').forEach(b=>b.onclick=()=>setSign(b.dataset.sign));
-all('[data-cup]').forEach(b=>b.onclick=()=>{if(src)setSign('auto');generation++;setImage(b.querySelector('img').src,b.dataset.cup,true)});
+by('after').onclick=()=>{player.close();go(film==='2'?'cup':'ritual')};
+function busy(txt){
+ read.disabled=!!txt;read.setAttribute('aria-busy',String(!!txt));read.textContent=txt||'Узнать, что увидела Мира'
+}
+function clear(){
+ requestId++;source=null;results=[];active=0;stopVoice();
+ for(const img of [photo,preview])img.removeAttribute('src');
+ preview.hidden=true;drop.classList.remove('has','sample');choose('cup','');
+ ink.replaceChildren();write('notice','');write('message','');by('manual').value='';by('manual').hidden=true;busy('');
+ for(const k of ['symbol','intro','story','act'])write(k,'')
+}
+function canvas(w,h){
+ const c=document.createElement('canvas');c.width=Math.round(w);c.height=Math.round(h);return c
+}
+async function load(src,sample=''){
+ clear();const id=requestId;
+ if(!sample&&(!src?.size||src.size>30*1024*1024||(src.type&&!/^image\/(?:jpeg|jpg|pjpeg|png|avif|gif|webp|heic|heif|bmp)$/i.test(src.type)))){
+  write('message','Выбери фото до 30 МБ. Лучше всего подойдут JPG, PNG или WebP.');return false
+ }
+ busy('Открываю фото…');
+ const url=sample?src:URL.createObjectURL(src);
+ try{
+  const im=new Image();im.src=url;await im.decode();if(requestId!==id)return false;
+  const w=im.naturalWidth,h=im.naturalHeight;
+  if(w*h>85e6)throw Error('big');
+  if(Math.min(w,h)<120||Math.max(w,h)/Math.min(w,h)>3.5)throw Error('small');
+  const scale=Math.min(1,1440/Math.max(w,h)),c=canvas(w*scale,h*scale);
+  const g=c.getContext('2d');g.fillStyle='#fffcf6';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);
+  const d=336/Math.max(w,h),small=canvas(w*d,h*d),sg=small.getContext('2d');
+  sg.fillStyle='#fffcf6';sg.fillRect(0,0,small.width,small.height);sg.drawImage(im,0,0,small.width,small.height);
+  source={c,pixels:sg.getImageData(0,0,small.width,small.height),url:c.toDataURL('image/jpeg',.92)};
+  preview.src=source.url;preview.hidden=false;drop.classList.add('has');drop.classList.toggle('sample',!!sample);
+  choose('cup',sample);return true
+ }catch(e){
+  if(id===requestId)write('message',e.message==='big'?'Снимок слишком большой. Попробуй уменьшить его.':e.message==='small'?'Попробуй фото покрупнее. В кадре должна быть одна чашка.':'Не удалось открыть фото. Попробуй другой снимок в JPG или PNG.');
+  return false
+ }finally{if(!sample)URL.revokeObjectURL(url);if(id===requestId)busy('')}
+}
 drop.onclick=()=>file.click();
 by('myphoto').onclick=e=>{e.preventDefault();go('cup');file.click()};
-file.onchange=()=>{const f=file.files[0];file.value='';if(f){if(src)setSign('auto');load(f)}};
-for(const name of ['dragenter','dragover','dragleave','drop'])drop.addEventListener(name,e=>{e.preventDefault();drop.classList.toggle('over',name==='dragover'||name==='dragenter');if(name==='drop'&&e.dataTransfer.files[0]){if(src)setSign('auto');load(e.dataTransfer.files[0])}});
-function analyze(pixels){
- // A stable visual seed from the strongest shadows in eight segments of the photo.
- const sums=Array(8).fill(0),counts=Array(8).fill(0);
- let count=0,total=0,totalSq=0;
- for(let y=0;y<72;y++)for(let x=0;x<72;x++){
-  const dx=x-35.5,dy=y-35.5,r=Math.hypot(dx,dy);if(r>32)continue;
-  const offset=(72*y+x)*4,v=.2126*pixels[offset]+.7152*pixels[offset+1]+.0722*pixels[offset+2];
-  const i=Math.floor((Math.atan2(dy,dx)+Math.PI)*4/Math.PI)%8;
-  sums[i]+=255-v;counts[i]++;count++;total+=v;totalSq+=v*v;
- }
- if(Math.sqrt(Math.max(0,totalSq/count-(total/count)**2))<4)throw Error('flat');
- const density=sums.map((n,i)=>n/counts[i]);
- return names[density.indexOf(Math.max(...density))]
-}
-async function load(f){
- const id=++generation;setImage('');
- if((f.type&&!/^image\/(jpeg|jpg|pjpeg|png|avif|gif|webp|heic|heif|bmp)$/i.test(f.type))||!f.size||f.size>30*1024*1024){msg.textContent='Выбери фото до 30 МБ. Лучше всего подойдут JPG, PNG или WebP.';return}
- const url=URL.createObjectURL(f);read.disabled=true;read.textContent='Открываем фото…';msg.textContent='Открываем фото…';
- try{
- const img=new Image();img.src=url;await img.decode();if(generation!==id)return;
- if(img.naturalWidth * img.naturalHeight > 90e6)throw Error('big');
- if(Math.min(img.naturalWidth,img.naturalHeight)<96)throw Error('small');
- const c=document.createElement('canvas'),s=Math.min(1,1440/Math.max(img.naturalWidth,img.naturalHeight));c.width=Math.round(img.naturalWidth*s);c.height=Math.round(img.naturalHeight*s);
- const ctx=c.getContext('2d');ctx.fillStyle='#fffcf6';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);
- const mini=document.createElement('canvas');mini.width=mini.height=72;
- let m=mini.getContext('2d'),d=Math.min(c.width,c.height);m.drawImage(c,(c.width-d)/2,(c.height-d)/2,d,d,0,0,72,72);
- const k=analyze(m.getImageData(0,0,72,72).data);setImage(c.toDataURL('image/jpeg',.91),k);
- }catch(e){if(id===generation){setImage('');msg.textContent=e.message==='big'?'Слишком большое разрешение. Попробуй уменьшить снимок.':e.message==='flat'?'На снимке почти не видно узора. Попробуй другое освещение.':e.message==='small'?'Снимок слишком маленький. Загрузи фото покрупнее.':'Не удалось открыть фото. Попробуй JPG или PNG.'}}
- finally{URL.revokeObjectURL(url)}
-}
-
-function result(){
- if(!src||!seed){msg.textContent='Сначала загрузи фото или выбери одну из трёх чашек.';drop.focus({preventScroll:true});msg.scrollIntoView({block:'center'});return}
- suggested=sign==='auto';const selected=suggested?seed:sign;
- if(suggested||first!==selected||!second){first=selected;second=first===seed?mate[first]:seed}
- present()
-}
-function present(){
- const mine=db[first],hers=db[second],a=mine.topics[theme],b=hers.topics[theme];
- by('rehearse').hidden=!(sample && src===by('firstCup').src);photo.src=src;photo.classList.toggle('sample',!!sample);
- write('topicline',(suggested?'Первая версия':'Твой образ')+' · '+titles[theme]);
- write('symbol',mine.name);write('intro',intro[first]);write('ask',a[2]);write('other',hers.name);
- write('story',b[0]);write('act',b[1]);
- shareText=['Чашка на двоих · '+titles[theme],mine.name+'. '+a[2],'Версия Миры — '+hers.name.toLowerCase()+'. '+b[0],'Попробуй сегодня. '+b[1]].join('\n\n');
- write('notice','');by('manual').hidden=true;by('manual').value='';go('reading')
-}
-function reset(){generation++;setImage('');setSign('auto');setTheme('me');go('cup')}
-read.onclick=result;
-by('reset').onclick=reset;
+file.onchange=()=>{const f=file.files[0];file.value='';if(f)load(f)};
+for(const name of ['dragenter','dragover','dragleave','drop'])drop.addEventListener(name,e=>{e.preventDefault();drop.classList.toggle('over',name==='dragover'||name==='dragenter');if(name==='drop'&&e.dataTransfer.files[0])load(e.dataTransfer.files[0])});
+for(const button of all('[data-cup]'))button.onclick=()=>load(button.querySelector('img').src,button.dataset.cup);
+function topic(t){theme=t;choose('theme',theme);if(results.length)present(active)}
+for(const button of all('[data-theme]'))button.onclick=()=>topic(button.dataset.theme);
+by('compare').onclick=async()=>{topic('love');go('cup');if(await load(by('firstCup').src,'toast'))analyse()};
+by('reset').onclick=()=>{clear();topic('me');go('cup')};
 by('retry').onclick=()=>go('cup');
-by('swap').onclick=()=>{[first,second]=[second,first];suggested=false;setSign(first);present()};
-by('copy').onclick=async()=>{
- const txt=shareText;if(!txt)return;
- try{await navigator.clipboard.writeText(txt);write('notice','Текст скопирован.')}catch{
- const area=by('manual');area.value=txt;area.hidden=false;area.focus();area.select();let ok=false;
- try{ok=document.execCommand('copy')}catch{}
- if(ok){area.hidden=true;write('notice','Текст скопирован.')}else write('notice','Выделенный текст можно скопировать вручную.')
+function analyse(){
+ if(!source){write('message','Сначала загрузи фото или выбери одну из четырёх чашек.');drop.focus({preventScroll:true});return}
+ if(read.disabled)return;
+ write('message','');busy('Мира рассматривает узор…');const id=++requestId;
+ setTimeout(()=>{
+  if(id!==requestId)return;
+  try{
+   results=detect(source.pixels);
+   if(!results.length){write('message','Пока не различаю чёткого узора. Сними гущу поближе у окна, без вспышки. Попробуй повернуть чашку.');return}
+   for(const hit of results)align(hit,source.pixels);
+   photo.src=source.url;by('shot').style.setProperty('--ratio',String(source.c.width/source.c.height));
+   by('tabs').hidden=results.length<2;by('tabs').replaceChildren();
+   results.forEach((v,i)=>{const b=document.createElement('button');b.textContent=shapes[v.id][0];b.dataset.hit=String(i);b.onclick=()=>present(i);by('tabs').append(b)});
+   present(0);if(location.hash==='#cup'||location.hash==='#reading')go('reading')
+  }catch{results=[];write('message','Не удалось рассмотреть фото. Попробуй другой снимок.')}
+  finally{busy('')}
+ },40)
+}
+read.onclick=analyse;
+// Refine the predicted region using the local contrast along the silhouette.
+function align(t,{data,width:W,height:H}){
+ const s=canvas(82,82),g=s.getContext('2d');g.scale(.82,.82);g.strokeStyle='white';g.lineWidth=1.6;g.stroke(new Path2D(shapes[t.id][1]));
+ const mask=g.getImageData(0,0,82,82).data,pts=[];for(let i=0;i<82*82;i+=2)if(mask[i*4+3]>100)pts.push([(i%82+.5)/82-.5,(Math.floor(i/82)+.5)/82-.5]);
+ const lum=(x,y)=>data[4*(Math.min(H-1,Math.max(0,y))*W+Math.min(W-1,Math.max(0,x)))+1];
+ let best=-1,bounds=t;
+ for(const scale of [.93,1,1.08])for(const dx of [-.045,0,.045])for(const dy of [-.045,0,.045]){
+  const x=t.x+dx*t.w,y=t.y+dy*t.h,w=t.w*scale,h=t.h*scale;
+  if(x-w*.46<0||y-h*.46<0||x+w*.46>1||y+h*.46>1)continue;
+  let amount=0;
+  for(const [u,v] of pts){
+   const px=Math.round((x+w*u)*W),py=Math.round((y+h*v)*H);
+   const p=lum(px,py),a=lum(px+2,py),b=lum(px-2,py),c=lum(px,py-2),d=lum(px,py+2);
+   amount+=Math.min(140,Math.max(p,a,b,c,d)-Math.min(p,a,b,c,d))
+  }
+  const score=amount/Math.max(1,pts.length)-37*(Math.abs(dx)+Math.abs(dy)+.65*Math.abs(1-scale));
+  if(score>best){best=score;bounds={x,y,w,h}}
  }
+ Object.assign(t,bounds)
+}
+function showInk(visible){
+ ink.toggleAttribute('hidden',!visible);by('toggleInk').setAttribute('aria-pressed',String(visible));write('toggleInk',visible?'Скрыть контур':'Показать контур')
+}
+by('toggleInk').onclick=()=>showInk(ink.hasAttribute('hidden'));
+function present(i){
+ stopVoice();active=i;const t=results[i],w=words[t.id],name=shapes[t.id][0];
+ const place=t.y<.34?'В верхней части снимка':t.y>.66?'Внизу на снимке':t.x<.38?'Слева от центра':t.x>.62?'Справа от центра':'В середине снимка';
+ const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+ path.setAttribute('d',shapes[t.id][1]);path.setAttribute('pathLength','1');
+ path.setAttribute('transform','translate('+((t.x-t.w/2)*1000)+' '+((t.y-t.h/2)*1000)+') scale('+(10*t.w)+' '+(10*t.h)+')');
+ ink.replaceChildren(path);showInk(true);choose('hit',String(active));
+ write('topicline','Бабушка Мира · '+themes[theme]);write('symbol',name);write('intro',place+' мне видится вот такой узор — '+w[0]+'.');
+ write('story',w[1]);write('act',w[2+Object.keys(themes).indexOf(theme)]);write('notice','');by('manual').hidden=true;by('manual').value='';
+ photo.alt='Кофейная гуща. Найденный образ — '+name.toLowerCase()+'.';by('speak').hidden=!voice()
+}
+function message(){return ['Чашка на двоих · '+themes[theme],...['symbol','intro','story','act'].map(k=>by(k).textContent)].join('\n\n')}
+function voice(){
+ try{const vs=window.speechSynthesis.getVoices().filter(v=>v.localService&&/^ru\b/i.test(v.lang));return vs.find(v=>/milena|katya|svetlana|милена|ирина|татьяна/i.test(v.name))||vs[0]}catch{return null}
+}
+if('speechSynthesis' in window){voice();window.speechSynthesis.addEventListener('voiceschanged',()=>{by('speak').hidden=!voice()});window.addEventListener('pagehide',stopVoice)}
+by('speak').onclick=()=>{
+ if(speaker){stopVoice();return}
+ const ru=voice();if(!ru)return;
+ const u=new SpeechSynthesisUtterance(['symbol','intro','story','act'].map(k=>by(k).textContent).join('\n'));
+ speaker=u;u.voice=ru;u.lang='ru-RU';u.rate=.94;write('speak','Остановить');
+ u.onend=u.onerror=()=>{if(speaker===u){speaker=null;write('speak','Послушать')}};
+ window.speechSynthesis.speak(u)
+};
+by('copy').onclick=async()=>{
+ const txt=message();
+ try{await navigator.clipboard.writeText(txt);write('notice','Текст скопирован.')}catch{by('manual').value=txt;by('manual').hidden=false;by('manual').focus();by('manual').select();write('notice','Скопируй выделенный текст.')}
 };
 function wrap(g,s,max){let out=[],row='';for(const word of s.split(' ')){let next=row?row+' '+word:word;if(row&&g.measureText(next).width>max){out.push(row);row=word}else row=next}if(row)out.push(row);return out}
-async function save(){
- const target=by('save');target.disabled=true;
+by('save').onclick=()=>{
  try{
- await photo.decode();
- const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1920;
- const g=canvas.getContext('2d'),green='#1d4435',copper='#97482d';
- g.fillStyle='#fbf6eb';g.fillRect(0,0,1080,1920);
- g.strokeStyle='#c9ac82';g.lineWidth=2;g.strokeRect(39,39,1002,1842);
- g.textAlign='center';g.fillStyle=green;g.font='49px Georgia, serif';g.fillText('Чашка на двоих',540,142);
- g.save();g.beginPath();g.arc(540,505,298,0,Math.PI*2);g.clip();
- const d=Math.min(photo.naturalWidth,photo.naturalHeight);g.drawImage(photo,(photo.naturalWidth-d)/2,(photo.naturalHeight-d)/2,d,d,242,207,596,596);g.restore();
- function para(str,y,size,style,n){
- let lines;do{g.font=style+' '+size+'px Georgia, serif';lines=wrap(g,str,852);if(lines.length<=n)break;size-=1}while(size>28);
- for(let [i,line] of lines.entries())g.fillText(line,540,y+i*size*1.22,865)
+ const t=results[active],c=canvas(1080,1920),g=c.getContext('2d'),green='#1d4435',copper='#97482d';
+ g.fillStyle='#fbf6eb';g.fillRect(0,0,1080,1920);g.strokeStyle='#c9ac82';g.lineWidth=2;g.strokeRect(39,39,1002,1842);
+ g.textAlign='center';g.fillStyle=green;g.font='49px Georgia, serif';g.fillText('Чашка на двоих',540,139);
+ const im=source.c,scale=Math.min(864/im.width,740/im.height),W=im.width*scale,H=im.height*scale,x=540-W/2,y=550-H/2;
+ g.save();g.beginPath();g.roundRect(x,y,W,H,40);g.clip();g.drawImage(im,x,y,W,H);
+ g.translate(x+W*(t.x-t.w/2),y+H*(t.y-t.h/2));g.scale(W*t.w/100,H*t.h/100);g.lineCap='round';g.lineJoin='round';
+ g.strokeStyle='#ffedab';g.shadowColor='#43230e';g.shadowBlur=6;g.lineWidth=500/Math.min(W*t.w,H*t.h);g.stroke(new Path2D(shapes[t.id][1]));g.restore();
+ g.font='italic 82px Georgia, serif';g.fillStyle=copper;g.fillText(by('symbol').textContent,540,1033,885);
+ function para(txt,y,size,rows){
+ let lines;do{g.font=size+'px Georgia, serif';lines=wrap(g,txt,850);if(lines.length<=rows)break;size--}while(size>23);
+ lines.forEach((line,i)=>g.fillText(line,540,y+i*size*1.22,865))
  }
- function label(str,y){g.fillStyle=copper;g.font='bold 30px Arial, sans-serif';g.fillText(str.toUpperCase(),540,y,900);g.fillStyle=green}
- label((suggested?'Первая версия':'Твой образ')+' · '+db[first].name,929);
- para(db[first].topics[theme][2],1029,54,'italic',4);
- g.strokeStyle='#d5bc94';g.beginPath();g.moveTo(420,1310);g.lineTo(660,1310);g.stroke();
- label('Версия Миры · '+db[second].name,1413);
- para(db[second].topics[theme][1],1515,46,'normal',5);
- const a=document.createElement('a');a.download='Chashka-'+first+'-'+second+'.png';a.href=canvas.toDataURL('image/png');document.body.append(a);a.click();a.remove();
- }catch(e){write('notice','Не удалось сохранить карточку. Попробуй скопировать текст.')}
- finally{target.disabled=false}
-}
-by('save').onclick=save;route()
+ g.fillStyle=green;para(by('story').textContent,1128,51,5);
+ g.fillStyle=copper;g.font='bold 30px Arial, sans-serif';g.fillText(themes[theme].toUpperCase(),540,1515);
+ g.fillStyle=green;para(by('act').textContent,1602,44,5);
+ const a=document.createElement('a');a.download='Chashka-'+t.id+'.png';a.href=c.toDataURL('image/png');document.body.append(a);a.click();a.remove();
+ }catch{write('notice','Не удалось сохранить карточку. Попробуй скопировать текст.')}
+};
+route();
+
 })();
 </script></body></html>
