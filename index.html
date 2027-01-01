@@ -56,9 +56,9 @@ p{font-size:18px;line-height:1.64;color:var(--muted)}
 .pair{grid-template-columns:.94fr 1.06fr;gap:9%;padding:clamp(64px,7vw,105px) 0}
 .picture{position:relative}
 .picture img{aspect-ratio:1/1;object-position:center;border-radius:50%}
-.drawing{position:absolute;top:-12.5%;left:0;width:100%;height:125%;fill:none;stroke:#fff4bd;stroke-linecap:round;stroke-linejoin:round;stroke-width:3px;filter:drop-shadow(0 1px 3px #8e4514)}
+.drawing{position:absolute;top:0;left:0;width:100%;height:100%;fill:none;stroke:#fff4bd;stroke-linecap:round;stroke-linejoin:round;stroke-width:3px;filter:drop-shadow(0 1px 3px #8e4514)}
 .drawing path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .65s ease}
-[data-see="bird"] .wings path,[data-see="bridge"] .arch path{stroke-dashoffset:0;transition-duration:1.45s}
+[data-see="glass"] .glass path,[data-see="tree"] .tree path{stroke-dashoffset:0;transition-duration:1.45s}
 .chips{display:flex;gap:10px;flex-wrap:wrap}
 .chips button{border:1px solid #bcb3a0;min-height:44px;border-radius:50px;padding:9px 18px;font-size:16px;line-height:1.3}
 .chips button:hover{border-color:var(--green)}
@@ -312,6 +312,14 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
  .hero .actions .under{font-size:15px}
 }
 .journal{font-weight:600;color:#843c29}.journal-small{display:none}.storyintro .journal{display:inline-block;margin-top:1.2rem}@media(max-width:880px){.head .journal-small{display:inline-flex}.head .primary-cup{display:none}.head .journal-small{font-size:15px}}@media(min-width:881px) and (max-width:1000px){nav{gap:15px;font-size:15px}.head .primary-cup{padding-inline:15px}}
+#ritual .actions{margin-top:22px;gap:15px 22px}
+#ritual .drawing{pointer-events:none;filter:drop-shadow(0 1px 2px #4e2113) drop-shadow(0 0 1px #744322)}
+#ritual .picture{aspect-ratio:1}#ritual .picture img{width:100%;height:100%}
+#ritual .chips button{padding-inline:clamp(11px,3vw,18px)}
+#ritual #note{min-height:3em}#ritual .actions .under{font-weight:600;color:#843c29}
+@media(max-width:680px){#ritual .pair{padding-block:30px;gap:20px}#ritual .picture{width:min(69vw,290px)}#ritual .actions{gap:15px 18px}#ritual .button{padding-inline:20px}#ritual .chips button{font-size:15px}#ritual #note{min-height:0}}
+@media(max-width:380px){#ritual .chips button{padding-inline:9px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){#ritual .drawing path{transition:none}}
 </style>
 </head>
 <body id="top" data-route="home" data-mode="local">
@@ -325,8 +333,8 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 </defs></svg>
 <header><div class="shell head">
 <a href="#top" class="brand"><svg aria-hidden="true"><use href="#brand"/></svg>Чашка на двоих</a>
-<nav class="forhome" aria-label="На странице"><a href="#ritual">Пример</a><a href="#stories">Ролики</a><a href="#brew">Как гадать</a><a class="journal" href="scripts.html">Сценарии</a></nav>
-<a class="button small journal-small forhome" href="scripts.html">Сценарии</a><a href="#cup" class="button small primary-cup forhome">Моя чашка</a><a href="#top" class="back forapp">На главную</a>
+<nav class="forhome" aria-label="На странице"><a href="#ritual">Пример</a><a href="#stories">Ролики</a><a href="#brew">Как гадать</a><a class="journal" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Суфлёр</a></nav>
+<a class="button small journal-small forhome" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Суфлёр</a><a href="#cup" class="button small primary-cup forhome">Моя чашка</a><a href="#top" class="back forapp">На главную</a>
 </div></header>
 <main id="home">
 <section class="hero shell">
@@ -340,24 +348,21 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 <figure class="heroart">
 <img class="portrait" src="mira.jpg" alt="Бабушка Мира, виртуальная ведущая в бордовом кардигане и тёмном шейном платке" fetchpriority="high">
 <figcaption>Бабушка Мира<small>Виртуальная ведущая · ИИ</small></figcaption>
-<a href="#ritual" class="inset" aria-label="Рассмотреть узор на дне этой чашки"><img src="bird.jpg" alt=""></a>
+<a href="#ritual" class="inset" aria-label="Рассмотреть узор на дне этой чашки"><img src="toast.jpg" alt=""></a>
 </figure>
 </section>
 <section class="ritual" id="ritual"><div class="shell pair">
-<figure class="picture" data-see="none" id="vision"><img id="firstCup" src="bird.jpg" alt="Две тёмные линии кофейной гущи сходятся на дне чашки" loading="lazy">
-<svg viewBox="0 0 500 625" class="drawing" aria-hidden="true"><g class="wings">
-<path pathLength="1" d="M93 177Q109 227 174 266Q218 292 239 327Q262 287 318 258Q370 228 387 177Q386 223 355 249L364 246Q349 270 311 281L319 280Q307 300 267 308Q264 326 247 335L240 354L234 336Q219 325 214 307Q185 301 162 282L171 281Q135 272 116 249L124 250Q92 220 93 177Z"/><path pathLength="1" d="M225 307Q227 289 244 289L257 294L245 300L249 312"/></g>
-<g class="arch"><path pathLength="1" d="M72 345H402M111 345V180M366 180V345M63 304Q98 254 111 195Q239 449 366 195Q376 249 410 304"/><path pathLength="1" d="M135 240V344M161 275V344M187 301V344M213 316V344M239 322V344M265 316V344M291 300V344M317 274V344M343 239V344"/></g></svg></figure>
-<div><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Чашка из ролика</p><h2>Птица <em>или мост?</em></h2>
-<p>Посмотри, как сходятся две линии. На что они похожи? Нажми на свой вариант, и я обведу его на фото.</p>
-<div class="chips" id="looks"><button aria-pressed="false" data-look="bird">Птица</button><button aria-pressed="false" data-look="bridge">Мост</button><button aria-pressed="true" data-look="none">Без линий</button></div>
-<p id="note" aria-live="polite">Пока смотришь, загадай вопрос. Его можно оставить при себе.</p>
-<button class="button" id="compare">Узнать версию Миры</button>
-</div>
-</div></section>
+<figure class="picture" data-see="none" id="vision"><img id="firstCup" src="toast.jpg" alt="У края чашки видна тонкая полоска гущи. К донышку она расширяется, вокруг рассыпаны крапинки." width="740" height="740">
+<svg viewBox="0 0 500 500" class="drawing" aria-hidden="true"><g class="glass"><path pathLength="1" d="M190 450 Q265 461 352 448"/><path pathLength="1" d="M273 453 C261 432 263 375 263 340"/><path pathLength="1" d="M262 341 C199 334 171 266 137 190 Q250 171 367 188 C337 259 325 325 262 341 Z"/><path pathLength="1" d="M233 260 a8 8 0 1 1 0 .1 M263 299 a6 6 0 1 0 0 .1 M287 241 a10 10 0 1 1 0 .1 M254 220 a5 5 0 1 1 0 .1 M283 274 a5 5 0 1 1 0 .1"/></g><g class="tree"><path pathLength="1" d="M178 456 Q217 454 237 425 Q244 337 204 294 L157 235 M294 435 Q272 328 330 270 L390 212 M225 459 Q248 443 264 420 Q277 449 342 449"/><path pathLength="1" d="M155 243 C111 248 89 188 130 164 C106 133 145 87 187 97 Q227 41 273 87 Q334 53 354 112 C402 109 432 160 390 216"/><path pathLength="1" d="M259 386 Q258 295 251 218 L224 166 M255 273 L300 187 L328 178 M258 351 Q199 247 171 193 M280 318 L355 232"/></g></svg></figure>
+<div><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Чашка из ролика</p><h2>За что <em>пьём?</em></h2>
+<p>Видишь тонкую линию у края чашки? Проведи по ней взглядом к донышку. Выбери, что видишь, и я обведу узор.</p>
+<div class="chips" id="looks"><button aria-pressed="false" data-look="glass">Бокал</button><button aria-pressed="false" data-look="tree">Дерево</button><button aria-pressed="true" data-look="none">Без линий</button></div>
+<p id="note" aria-live="polite">«Ты мне что, шампанского в кофе налила?»</p>
+<div class="actions"><button class="button" id="compare">Узнать версию Миры</button><a class="under" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Открыть суфлёр</a></div>
+</div></div></section>
 <section class="stories shell" id="stories">
-<div class="storyintro"><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Истории за кофе</p><h2>Двадцать секунд<br><em>для себя</em></h2><p>Останови ролик на первом узоре или выбери одну из трёх чашек. В конце можно сравнить наши ответы.</p><a class="under journal" href="scripts.html">Читать сценарии</a></div>
-<button class="poster" data-film="1" aria-label="Смотреть ролик «Птица или мост?»"><img loading="lazy" src="bird.jpg" alt=""><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="pname">Птица или мост?<small>0:20</small></span></button>
+<div class="storyintro"><p class="label"><svg aria-hidden="true"><use href="#star"/></svg>Истории за кофе</p><h2>Двадцать секунд<br><em>для себя</em></h2><p>В первом ролике Мира поднимает тост. Во втором тебе достанется одна из трёх чашек. Какую выберешь?</p><a class="under journal" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Сценарии и суфлёр</a></div>
+<button class="poster" data-film="1" aria-label="Смотреть ролик «За что пьём?»"><img loading="lazy" src="toast.jpg" alt=""><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="pname">За что пьём?<small>0:20</small></span></button>
 <button class="poster" data-film="2" aria-label="Смотреть ролик «Три чашки»"><img loading="lazy" src="three.jpg" alt=""><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="pname">Три чашки<small>0:22</small></span></button>
 </section>
 <section class="ritual" id="brew"><div class="shell pair">
@@ -397,65 +402,15 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 <div class="second"><div class="signature"><img id="tiny" alt=""><div><p class="label">Версия Миры</p><h2 id="other"></h2></div></div><p id="story"></p></div>
 <div class="actionbox"><span class="label">Попробуй сегодня</span><p id="act"></p></div>
 <div class="adjust"><button class="under" id="swap">Поменять образы местами</button><button class="under" id="retry">Изменить выбор</button></div>
-<div class="actions"><button id="save" class="button">Скачать карточку</button><button id="copy" class="under">Скопировать текст</button></div>
+<div class="actions"><button id="save" class="button">Скачать карточку</button><button id="copy" class="under">Скопировать текст</button><a id="rehearse" class="under" href="scripts.html?story=1&amp;lang=ru&amp;v=toast" hidden>Суфлёр к ролику</a></div>
 <p class="fine">В карточке будет фото чашки. Копируется только текст.</p><p id="notice" role="status"></p><textarea id="manual" hidden readonly aria-label="Текст для копирования"></textarea>
 </article></div></section>
 </main>
-<footer><div class="shell"><a href="#top" class="brand"><svg aria-hidden="true"><use href="#brand"/></svg>Чашка на двоих</a><span>Игра с ассоциациями · 32 кофейные истории</span><a class="under" href="scripts.html">Сценарии</a><a class="under" href="#questions">Как это работает</a></div></footer>
+<footer><div class="shell"><a href="#top" class="brand"><svg aria-hidden="true"><use href="#brand"/></svg>Чашка на двоих</a><span>Игра с ассоциациями · 32 кофейные истории</span><a class="under" href="scripts.html?story=1&amp;lang=ru&amp;v=toast">Суфлёр</a><a class="under" href="#questions">Как это работает</a></div></footer>
 <dialog id="player" aria-label="Кофейная история"><button aria-label="Закрыть" id="close">×</button><video controls playsinline preload="none"></video><button id="after">Выбрать чашку</button></dialog>
 <script>window.READINGS = {
-  bird: {
-    name: 'Птица',
-    intro: 'Для меня птица в чашке — маленькая весточка, у которой уже расправлены крылья.',
-    topics: {
-      love: [
-        'Знаешь эти сообщения с фотографией смешной вывески и подписью «Смотри, совсем как тогда»? Мне они кажутся признанием в нежности. В самом обычном дне вдруг нашлось место для двоих.',
-        'Вспомни одну вашу шутку и подбери к ней картинку, которая будет понятна только вам.',
-        'С кем у тебя есть свой язык, на котором хватает пары слов?'
-      ],
-      work: [
-        'С высоты птичьего полёта хорошо видно, куда ведёт дорога. В работе такой взгляд иногда появляется, когда объясняешь свой замысел человеку из другой профессии и вдруг слышишь, что для тебя главное.',
-        'Попробуй за двадцать секунд рассказать о своей затее без единого рабочего термина.',
-        'На каком месте в этом рассказе тебе захотелось замедлиться и поделиться подробностями?'
-      ],
-      me: [
-        'Утром я иногда открываю окно и пытаюсь различить в общем щебете одну маленькую птицу. Забавно, как быстро учишься узнавать её голос. С собственными желаниями можно попробовать так же.',
-        'Открой окно на минуту. Потом закончи фразу «Сегодня мне хочется хоть немного…»',
-        'Какое тихое желание повторяется у тебя изо дня в день?'
-      ],
-      choice: [
-        'Ласточка делает над двором несколько кругов, прежде чем выбрать место для гнезда. Мне нравится эта свобода примеряться к разным местам и присматриваться к ним с каждым новым кругом.',
-        'Выбери один вариант и придумай, как испытать его за час без обязательств.',
-        'Что тебе хочется попробовать, если после первой попытки всё ещё можно передумать?'
-      ]
-    }
-  },
-  bridge: {
-    name: 'Мост',
-    intro: 'Мост похож на первую фразу в разговоре, до которого долго не доходили руки.',
-    topics: {
-      love: [
-        'У моста есть два берега. Со своего можно позвать, помахать рукой, предложить встретиться на середине. А потом оставить немного тишины, чтобы у другого человека было время услышать и ответить.',
-        'Набросай в заметках одну фразу, с которой тебе хотелось бы начать разговор. С отправкой можно подождать.',
-        'Что хочется сказать, даже если ты пока не знаешь, каким будет ответ?'
-      ],
-      work: [
-        'Иногда между двумя частями одной работы зияет крошечный зазор. Один человек уже закончил свою часть, второй ждёт, когда можно начать. Тут мне представляется мост длиной в одно короткое сообщение.',
-        'Посмотри на одно общее дело и уточни, у кого сейчас следующий ход.',
-        'Кому было бы полезно увидеть промежуточный результат уже сегодня?'
-      ],
-      me: [
-        'Мне нравятся мостики через узкие каналы. Всего несколько шагов, а на другом берегу уже тише. В обычном дне таким переходом может стать маленький ритуал между работой и вечером.',
-        'Закончив дела, выйди на короткую прогулку вокруг дома или поставь одну любимую песню.',
-        'По какой мелочи ты понимаешь, что теперь время принадлежит тебе?'
-      ],
-      choice: [
-        'С середины моста хорошо видно оба берега. Я бы ненадолго задержалась здесь и подумала, какую часть привычной жизни особенно хочется взять с собой, даже если многое вокруг поменяется.',
-        'Назови одну привычку или встречу, для которой сохранишь время при любом выборе.',
-        'Что из нынешней жизни тебе хочется найти и на другом берегу?'
-      ]
-    }
-  },
+  glass: {"name":"Бокал","intro":"Тонкая ножка у края чашки, а выше — россыпь пузырьков. Бокал в гуще — к встрече. За нас с тобой! И чтоб в следующий раз — за одним столом.","topics":{"love":["Бокал в гуще — к встрече. Знаешь, за что я выпью? За нас с тобой. И чтоб в следующий раз — за одним столом.","Предложи тому, по кому скучаешь, выпить вместе кофе. Назови день, когда у тебя есть время.","Кого хочется увидеть по другую сторону стола?"],"work":["Как-то раз мы с подругой допоздна готовили её первую выставку. Утром пили кофе среди коробок и чокнулись бумажными стаканчиками. Вот тот кофе я до сих пор помню.","Напиши тому, кто помог тебе закончить дело. Вспомни одну конкретную мелочь, за которую хочется сказать спасибо.","С кем ты разделишь радость от последнего удачного дела?"],"me":["Я держала в шкафу два красивых бокала для особого случая. А сегодня налила в один вишнёвый компот. Пятница, я дома, компот удался. Мне хватило трёх поводов.","Достань любимую посуду и придумай короткий тост за себя.","За что сегодня можно поднять бокал в твою честь?"],"choice":["Представь, что год прошёл и мы опять сидим на этой кухне. Ты поднимаешь бокал и смеёшься. Наконец-то решилась! Ну-ка, расскажи, на что?","Примерь к каждому варианту тост «Как же я рада, что тогда…». Какой хочется договорить?","Какой выбор тебе захочется отпраздновать через год?"]}},
+  tree: {"name":"Дерево","intro":"У самого края виден ствол, а ближе к донышку он расходится на веточки. Мне вспоминается яблоня, под которой мы ставили стол на лето.","topics":{"love":["У нас под яблоней стоял стол на четверых. Когда приходили гости, дед выносил длинную скамейку. И всегда оказывалось, что можно ещё немножко подвинуться.","Вспомни, с кем вы раньше часто сидели за одним столом. Отправь этому человеку пару тёплых слов.","Кого ты позовёшь посидеть под этим деревом?"],"work":["На нашей яблоне одна ветка плодоносила раньше всех. Пока я ждала, когда поспеет весь урожай, первые яблоки уже падали в траву.","Покажи кому-нибудь одну готовую часть своей работы и спроси, что в ней пригодилось.","Какую часть дела ты уже можешь показать?"],"me":["Летом я ставлю стул в тень под деревом. Через полчаса тень уходит в сторону. Тогда я просто переставляю стул. Иногда для удобства хватает такого маленького движения.","Выбери место, где тебе хорошо сидится. Проведи там время, пока пьёшь кофе.","Где тебе легче всего перевести дух?"],"choice":["Видишь развилку? В детстве я выбирала ветку, на которую могла поставить ногу. С неё уже было видно, куда тянуться дальше.","Для каждого варианта придумай по одному действию на десять минут. Попробуй то, которое больше увлекает.","С какой ветки тебе хочется начать?"]}},
   path: {
     name: 'Тропинка',
     intro: 'Тропинка для меня — продолжение истории, которое пока прячется за поворотом.',
@@ -554,7 +509,7 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
         'Какой звук, запах или цвет тебе хочется унести из этого дня?'
       ],
       choice: [
-        'На берегу видно, до какой черты обычно доходит вода. Мне эта линия напоминает о собственных границах. Выбирая новое занятие, полезно заранее решить, сколько места в твоём расписании ему можно отдать.',
+        'Волна оставляет на песке тонкую полоску пены. Мне эта линия напоминает о собственных границах. Выбирая новое занятие, полезно заранее решить, сколько места в твоём расписании ему можно отдать.',
         'Прикинь, сколько часов в неделю получится выделить на каждый вариант, сохранив время на отдых.',
         'Где для тебя проходит граница между приятным увлечением и ещё одной обязанностью?'
       ]
@@ -618,10 +573,10 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 'use strict';
 const by=id=>document.getElementById(id),one=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const db=window.READINGS,names=Object.keys(db),titles={me:'Для себя',love:'Отношения',work:'Работа',choice:'Выбор'};
-const mate={bird:'bridge',bridge:'bird',path:'branch',branch:'path',moon:'wave',wave:'moon',key:'heart',heart:'key'};
+const mate={glass:'tree',tree:'glass',path:'branch',branch:'path',moon:'wave',wave:'moon',key:'heart',heart:'key'};
 const intro={
- bird:'Два взмаха крыльев. В кофейных историях с птицей часто прилетает весточка.',
- bridge:'Два берега, между ними тонкая линия. Иногда её хватает, чтобы снова оказаться рядом.',
+ glass:db.glass.intro,
+ tree:db.tree.intro,
  path:'За поворотом тропинки спрятано продолжение. Как раз столько, чтобы захотелось сделать ещё шаг.',
  branch:'У одной ветки десятки побегов. Знакомое дело может вдруг пустить росток в неожиданную сторону.',
  moon:'У месяца виден только краешек. Остальное можно спокойно разглядывать день за днём.',
@@ -630,7 +585,7 @@ const intro={
  heart:'Сердце похоже на подпись от руки в конце длинного письма. Его ставят там, где уже всё сказано.'
 };
 const preview=by('preview'),photo=by('resultphoto'),file=by('file'),drop=by('drop'),msg=by('message'),read=by('read'),player=by('player'),video=one('video');
-const films={1:'story1.mp4',2:'story2.mp4'};
+const films={1:'story1.mp4?v=toast',2:'story2.mp4'};
 let theme='me',sign='auto',seed='',sample='',src='',generation=0,first='',second='',look='none',film='1',suggested=false,shareText='';
 function write(id,str){by(id).textContent=str}
 function choose(key,val){all('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===val)))}
@@ -656,10 +611,10 @@ function route(){
 function go(key){if(location.hash==='#'+key)route();else location.hash=key}
 window.addEventListener('hashchange',route);
 by('tiny').src=one('.portrait').src;
-const ideas={bird:'Представь, что у этой птицы в клюве записка. От кого она?',bridge:'Вот два берега, а между ними мост. С кем хочется встретиться на середине?',none:by('note').textContent};
+const ideas={glass:'«Смотри, вот ножка бокала. Вон и пузырьки пошли!»',tree:'«А если это яблоня? Под ней как раз хватит места для столика на двоих».',none:by('note').textContent};
 all('[data-look]').forEach(b=>b.onclick=()=>{look=b.dataset.look;by('vision').dataset.see=look;choose('look',look);write('note',ideas[look])});
-by('compare').onclick=()=>{generation++;setImage(by('firstCup').src,'bird',true);setSign(look==='none'?'auto':look);setTheme('love');result()};
-all('[data-film]').forEach(b=>b.onclick=()=>{film=b.dataset.film;video.src=films[film];write('after',film==='1'?'Птица или мост?':'Выбрать чашку');player.showModal();video.play().catch(()=>{})});
+by('compare').onclick=()=>{generation++;setImage(by('firstCup').src,'tree',true);setSign(look==='none'?'auto':look);setTheme('love');result()};
+all('[data-film]').forEach(b=>b.onclick=()=>{film=b.dataset.film;video.src=films[film];write('after',film==='1'?'За что пьём?':'Выбрать чашку');player.showModal();video.play().catch(()=>{})});
 by('close').onclick=()=>player.close();player.onclick=e=>{if(e.target===player)player.close()};
 player.onclose=()=>{video.pause();video.removeAttribute('src');video.load()};
 by('after').onclick=()=>{player.close();if(film==='2')go('cup');else go('ritual')};
@@ -710,7 +665,7 @@ function result(){
 }
 function present(){
  const mine=db[first],hers=db[second],a=mine.topics[theme],b=hers.topics[theme];
- photo.src=src;photo.classList.toggle('sample',!!sample);
+ by('rehearse').hidden=!(sample && src===by('firstCup').src);photo.src=src;photo.classList.toggle('sample',!!sample);
  write('topicline',(suggested?'Первая версия':'Твой образ')+' · '+titles[theme]);
  write('symbol',mine.name);write('intro',intro[first]);write('ask',a[2]);write('other',hers.name);
  write('story',b[0]);write('act',b[1]);
