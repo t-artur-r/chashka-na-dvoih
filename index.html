@@ -335,9 +335,10 @@ blockquote{font-size:clamp(24px,2.1vw,33px);line-height:1.3}
 .shot{display:block;position:relative;max-width:100%;margin:auto;border-radius:22px;overflow:hidden;background:var(--cream)}
 #product .chosen .shot img{width:100%;height:auto;max-height:none;aspect-ratio:auto;display:block;margin:0;border-radius:0}
 #ink{inset:0;position:absolute;width:100%;height:100%;pointer-events:none;fill:none;stroke:#ffeeba;stroke-width:2.6px;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #321302) drop-shadow(0 0 1px #351609)}
-#ink path{vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;animation:trace 1.65s ease-out forwards}
-@keyframes trace{to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){#ink path{animation:none;stroke-dashoffset:0}}
+#ink path{vector-effect:non-scaling-stroke}
+#ink:not([hidden]){animation:trace 1.15s ease-out}
+@keyframes trace{from{clip-path:inset(0 0 100% 0);opacity:.2}to{clip-path:inset(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){#ink:not([hidden]){animation:none}}
 .imageactions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 24px;margin-top:16px}
 .imageactions .under{font-size:15px;min-height:36px}
 #product .headshot img{width:54px;height:54px}#product .headshot{margin-bottom:10px}
@@ -671,12 +672,12 @@ function showInk(visible){
 by('toggleInk').onclick=()=>showInk(ink.hasAttribute('hidden'));
 function present(i){
  stopVoice();active=i;const t=results[i],w=words[t.id],name=shapes[t.id][0];
- const place=t.y<.34?'В верхней части снимка':t.y>.66?'Внизу на снимке':t.x<.38?'Слева от центра':t.x>.62?'Справа от центра':'В середине снимка';
+ const place=t.y<.34?'В верхней части снимка':t.y>.66?'Внизу на снимке':t.x<.38?'Слева от центра':t.x>.62?'Справа от центра':'В центре';
  const path=document.createElementNS('http://www.w3.org/2000/svg','path');
- path.setAttribute('d',shapes[t.id][1]);path.setAttribute('pathLength','1');
+ path.setAttribute('d',shapes[t.id][1]);
  path.setAttribute('transform','translate('+((t.x-t.w/2)*1000)+' '+((t.y-t.h/2)*1000)+') scale('+(10*t.w)+' '+(10*t.h)+')');
  ink.replaceChildren(path);showInk(true);choose('hit',String(active));
- write('topicline','Бабушка Мира · '+themes[theme]);write('symbol',name);write('intro',place+' мне видится вот такой узор — '+w[0]+'.');
+ write('topicline','Бабушка Мира · '+themes[theme]);write('symbol',name);write('intro',place+' — '+w[0]+'.');
  write('story',w[1]);write('act',w[2+Object.keys(themes).indexOf(theme)]);write('notice','');by('manual').hidden=true;by('manual').value='';
  photo.alt='Кофейная гуща. Найденный образ — '+name.toLowerCase()+'.';by('speak').hidden=!voice()
 }
